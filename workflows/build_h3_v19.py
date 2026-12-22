@@ -1,5 +1,11 @@
-"""Збирає MiniMaxH3_V19.json: одна база, один семплер, три зв'язки LoRA. Запуск: python3 build_h3_v19.py"""
-import json, pathlib
+"""Збирає V19: одна база, один семплер, три зв'язки LoRA.
+python3 build_h3_v19.py      -> MiniMaxH3_V19.json (Singularity V2)
+python3 build_h3_v19.py v3   -> MiniMaxH3_V19_SingularityV3.json"""
+import json, pathlib, sys
+
+V3 = sys.argv[1:] == ["v3"]
+BASE = f"Minimax-h3_Singularity_ref2va_{'v3' if V3 else 'v2'}_int8.safetensors"
+NAME = "MiniMaxH3_V19_SingularityV3" if V3 else "MiniMaxH3_V19"
 
 HERE = pathlib.Path(__file__).parent
 PROMPT = (HERE / "h3_v19_prompt.txt").read_text(encoding="utf-8").strip()
@@ -77,9 +83,9 @@ for nid, x, t, f, m in (
 
 # ---------- 03 моделі ----------
 X = 1610
-node(20, "UNETLoader", "БАЗА · Singularity V2", (X, 90), (520, 90), VIOLET,
+node(20, "UNETLoader", f"БАЗА · Singularity {'V3' if V3 else 'V2'}", (X, 90), (520, 90), VIOLET,
      [("unet_name", "COMBO", "w"), ("weight_dtype", "COMBO", "w")], [("MODEL", "MODEL")],
-     ["Minimax-h3_Singularity_ref2va_v2_int8.safetensors", "default"])
+     [BASE, "default"])
 node(21, "CLIPLoader", "Текст-енкодер", (X, 225), (520, 110), VIOLET,
      [("clip_name", "COMBO", "w"), ("type", "COMBO", "w"), ("device", "COMBO", "ow")], [("CLIP", "CLIP")],
      ["qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors", "minimax", "default"])
@@ -137,7 +143,7 @@ node(63, "VHS_VideoCombine", "ФІНАЛЬНЕ ВІДЕО", (2210, 90), (520, 12
      [("images", "IMAGE"), ("audio", "AUDIO", "o"), ("meta_batch", "VHS_BatchManager", "o"), ("vae", "VAE", "o"),
       ("frame_rate", "FLOAT", "w"), ("loop_count", "INT", "w"), ("filename_prefix", "STRING", "w"), ("format", "COMBO", "w"),
       ("pingpong", "BOOLEAN", "w"), ("save_output", "BOOLEAN", "w")], [("Filenames", "VHS_FILENAMES")],
-     {"frame_rate": 24, "loop_count": 0, "filename_prefix": "H3_V19", "format": "video/h264-mp4", "pix_fmt": "yuv420p",
+     {"frame_rate": 24, "loop_count": 0, "filename_prefix": "H3_V19_S3" if V3 else "H3_V19", "format": "video/h264-mp4", "pix_fmt": "yuv420p",
       "crf": 17, "save_metadata": False, "trim_to_audio": False, "pingpong": False, "save_output": True}, cnr=None)
 for s, sl, d, n in ((50, 0, 56, "model"), (55, 0, 56, "conditioning"), (50, 0, 57, "model"), (51, 1, 57, "steps"), (3, 0, 58, "noise_seed"),
                     (58, 0, 60, "noise"), (56, 0, 60, "guider"), (59, 0, 60, "sampler"), (57, 0, 60, "sigmas"), (55, 1, 60, "latent_image"),
@@ -164,6 +170,13 @@ NOTE = """### V19 · один прохід, без апскейлера
 ### Спробувати потім (якщо файли є в списку)
 - База: Minimax-h3_Singularity_ref2va_v3_int8. Кращі рух і картинка, але автор сам міряв гіршу схожість з фото. НЕ бери pruned: Turbo v4 EMA на неї не лягає.
 - Режими 2 і 3: замість Ref2V Turbo 8 - minimax_h3_ref2v_turbo_fusion_8step_v1.0_comfyui."""
+if V3:
+    head, tail = NOTE.split("- База: ")
+    NOTE = head.replace("### V19 ·", "### V19 на Singularity V3 ·") + tail[tail.index("- Режими 2 і 3"):] + """
+
+### База V3
+- Потрібен саме Minimax-h3_Singularity_ref2va_v3_int8. НЕ бери pruned: Turbo v4 EMA на неї не лягає.
+- Рух, картинка і звук кращі, але автор сам міряв гіршу схожість з фото і стабільність. Якщо лице пливе, вертайся на V2."""
 node(70, "MarkdownNote", "V19 · як користуватись", (60, 1520), (580, 640), GREEN, widgets=[NOTE])
 
 done, order = set(), 0
@@ -177,9 +190,9 @@ while len(done) < len(nodes):
 groups = [("01 // КЕРУВАННЯ", (40, 40, 620, 1200), PINK), ("02 // ФОТО", (680, 40, 890, 450), BLUE), ("03 // МОДЕЛІ", (1590, 40, 560, 630), VIOLET),
           ("04 // РЕЦЕПТИ РЕЖИМІВ", (680, 540, 890, 730), PINK), ("05 // ГЕНЕРАЦІЯ", (1590, 720, 560, 590), GREEN),
           ("06 // ДЕКОД", (1590, 1350, 560, 130), CYAN), ("07 // РЕЗУЛЬТАТ", (2190, 40, 560, 1270), YELLOW)]
-wf = {"id": "0b9f6c3e-5d0b-4d0e-9a4f-18a0c0de0019", "revision": 0, "last_node_id": max(nodes), "last_link_id": len(links),
+wf = {"id": f"0b9f6c3e-5d0b-4d0e-9a4f-18a0c0de00{'20' if V3 else '19'}", "revision": 0, "last_node_id": max(nodes), "last_link_id": len(links),
       "nodes": list(nodes.values()), "links": links,
       "groups": [{"id": i + 1, "title": t, "bounding": [b[0], b[1] - 18, b[2], b[3] + 18], "color": c, "flags": {}} for i, (t, b, c) in enumerate(groups)],
       "config": {}, "extra": {"ds": {"scale": 0.45, "offset": [0, 0]}}, "version": 0.4}
-(HERE / "MiniMaxH3_V19.json").write_text(json.dumps(wf, ensure_ascii=False, indent=1), encoding="utf-8")
+(HERE / f"{NAME}.json").write_text(json.dumps(wf, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(nodes), "nodes", len(links), "links")
