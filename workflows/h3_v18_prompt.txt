@@ -1,0 +1,21 @@
+subject_definitions:
+<Subject 1> is the young adult woman whose facial identity and straight jet-black chin-length bob with a centre parting come from <Picture 2>, and whose three-quarter angle and upper-body build come from <Picture 1>, bareheaded and wearing a sharp fitted black blazer open over a white opaque ribbed tank top while holding one matte-black wireless handheld microphone in her right hand below her chin at collarbone height.
+
+summary:
+[reference generation] In a 12-second vertical 9:16 two-shot live stand-up comedy special clip with synchronized native Russian dialogue, <Subject 1> plays a sweet, innocent setup in a three-quarter medium shot before a cut to a front medium close-up pushing in on her bold punchline as the crowd roars with laughter and applause.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): partially_preserved - retains facial identity and straight jet-black chin-length bob with a centre parting from <Picture 2>, and three-quarter angle and upper-body build from <Picture 1>, wearing a fitted black blazer over a white ribbed tank top.
+
+detailed_description:
+Live-action stand-up comedy special footage in vertical 9:16, warm tungsten overhead stage spotlight paired with soft amber club practicals in the out-of-focus background, natural highlight roll-off, fine 35mm film grain, crisp real-time motion, and tactile wool-blazer and red-brick detail.
+
+[Shot 1] On an intimate dark comedy club stage with a dark red brick back wall, a tall wooden barstool, and one single empty chrome mic stand, the camera holds a static medium shot in three-quarter view. <Subject 1> stands beside the barstool, framed from the waist upward, holding the matte-black wireless microphone below her chin at collarbone height in her right hand while her left hand rests on the barstool seat. Speaking into the stage mic in a soft, velvety, teasing native Russian voice, <Subject 1> (S1) opens playfully, <d>[Russian] Парни всегда ведутся на мой милый, <pause> ангельский голос.</d> At 00:03.600, she lays her left palm lightly against her collarbone and leans slightly toward the audience, dropping into an intimate murmur, <d>[Russian] Думают: <whisper>боже, какая нежная девочка.</whisper></d> She holds a quiet beat with a coy half-smile and a subtle natural blink, glancing toward the darkened crowd on screen-left.
+
+[Shot 2] At 00:06.600, the camera cuts to a front medium close-up from the upper chest upward, pushing in with small amplitude at slow speed. <Subject 1> straightens with cheeky, commanding swagger, holding the wireless microphone below her chin in her right hand while her left hand rests on her blazer lapel. She fires off the punchline in the same velvety voice with bold, razor-sharp comedic timing, <d>[Russian] Пока я, блядь, в постели <i>не начну командовать</i>, как сержант, нахуй!</d> Immediately closing her mouth silently, she lowers the microphone to chest height and holds a triumphant half-smirk with a slight head tilt while a loud wave of live audience laughter, cheers, and enthusiastic applause bursts out across the club.
+
+overall_soundscape:
+Live comedy club PA microphone acoustics with warm stage resonance, subtle blazer fabric rustle as she moves, and quiet club air beneath her setup.
+
+non_diegetic_music:
+N/A
