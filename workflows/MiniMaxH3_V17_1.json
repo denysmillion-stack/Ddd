@@ -1,0 +1,4139 @@
+{
+ "id": "b5b29235-a4f9-4bf2-9dd0-c4bb4cb43ca4",
+ "revision": 13,
+ "last_node_id": 4040,
+ "last_link_id": 65,
+ "nodes": [
+  {
+   "id": 4001,
+   "type": "PrimitiveInt",
+   "pos": [
+    54.65771522946352,
+    102.99166929821664
+   ],
+   "size": [
+    580,
+    82
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PrimitiveInt",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "value": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "value",
+     "name": "value",
+     "type": "INT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      1,
+      2
+     ]
+    }
+   ],
+   "title": "РЕЖИМ (1 = А SelfLift · 2 = Б один прохід · 3 = С SageAttn)",
+   "widgets_values": [
+    2,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "value": 2,
+    "control_after_generate": "fixed"
+   },
+   "color": "#ff2bd6"
+  },
+  {
+   "id": 138,
+   "type": "PrimitiveStringMultiline",
+   "pos": [
+    60,
+    200
+   ],
+   "size": [
+    580,
+    320
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 1,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PrimitiveStringMultiline",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "value",
+     "name": "value",
+     "type": "STRING",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      5
+     ]
+    }
+   ],
+   "title": "ПРОМПТ",
+   "widgets_values": [
+    "\n\nsubject_definitions:\n<Subject 1>: The young woman whose facial identity and straight jet-black chin-length bob with a centre parting come from <Picture 2>, and whose three-quarter angle and upper-body proportions come from <Picture 1>. She is bareheaded, performing onstage while holding one matte-black wireless handheld stage microphone in her right hand below her chin at collarbone height. She speaks with a soft, sweet, velvety, subtly breathy youthful feminine Russian voice in a warm low-middle register with a silky, playful, alluring timbre and smooth teasing cadence.\n<Subject 2>: A sharp fitted black blazer worn open over a simple white ribbed tank top and dark high-waisted jeans.\n<Subject 3>: One intimate dark stand-up comedy club stage with a warm overhead spotlight, an exposed dark red brick back wall, one tall wooden barstool beside one single empty chrome mic stand, and soft warm ambient club lights glowing in the out-of-focus background.\n\nsummary:\n[reference generation] A 12-second vertical 9:16 three-shot live stand-up comedy special clip inside <Subject 3> with synchronized native Russian dialogue. Opening in a playful three-quarter medium shot as bareheaded <Subject 1> in <Subject 2> charms the crowd in a sweet, velvety, alluring voice, cutting to a front medium shot for a teasing whispered beat, and finishing in a tight front medium close-up pushing in slowly on her wicked, unfiltered punchline as the audience erupts in laughter and applause.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): partially_preserved - retains facial identity and straight jet-black chin-length bob with a centre parting from <Picture 2>, and three-quarter angle and upper-body proportions from <Picture 1>, with outfit replaced by <Subject 2>.\n<Subject 2> (worn in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - fitted black blazer over a white ribbed tank top and dark high-waisted jeans.\n<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - intimate dark stand-up comedy club stage with warm overhead spotlight, dark red brick back wall, one wooden barstool, and one empty chrome mic stand.\n<Picture 1> and <Picture 2> serve only as appearance references; no frame of the target video reproduces their compositions.\n\ndetailed_description:\nVertical 9:16 live-action stand-up comedy special footage inside <Subject 3>, captured with three crisp camera angles, warm overhead stage spotlight illuminating <Subject 1> against the textured dark brick wall, rich club depth, and intimate live-show energy.\n\n[Shot 1] Three-quarter angle medium shot from stage-left panning right with small amplitude at slow speed to follow <Subject 1> wearing <Subject 2> from the waist upward as she glides two playful, poised steps across the lit stage toward the wooden barstool. Holding the matte-black wireless microphone cleanly below her chin at collarbone height in her right hand, she tilts her head coyly and brushes a strand of her straight jet-black bob lightly behind her shoulder with her natural five-fingered left hand, flashing a sweet, innocent half-smile with a subtle natural blink. Speaking into the stage mic in her soft, sweet, velvety, subtly breathy youthful feminine Russian voice with a warm low-middle register and silky alluring cadence, <Subject 1> (S1) opens playfully, <d>[Russian] Парни всегда ведутся на мой милый, <pause> ангельский голос.</d> Right after the line, she lingers with a charming, teasing sideways glance toward the darkened crowd. End frame: three-quarter medium shot of <Subject 1> by the barstool, head tilted coyly with a sweet teasing glance.\n\n[Shot 2] At 00:03.850, the camera cuts to a front medium shot from the waist upward with subtle handheld micro-sway as <Subject 1> leans gently forward toward the audience, resting her left fingertips lightly against her collarbone in mock-angelic sweetness. Keeping the wireless microphone cleanly below her chin, she drops her velvety voice into a soft, intimate, teasing murmur, <d>[Russian] Думают: <whisper>боже, какая нежная девочка.</whisper></d> She holds a delicious, quiet beat, lowering her gaze coyly for a fraction of a second before snapping her gaze sharply back up toward the crowd with a sudden wicked, mischievous smirk. End frame: front medium shot of <Subject 1> centered under the spotlight, snapping her gaze up with a mischievous smirk.\n\n[Shot 3] At 00:07.400, the camera cuts to a tight front medium close-up from the upper chest upward, pushing in with tiny amplitude at slow speed as <Subject 1> straightens up with cheeky, commanding swagger while keeping that same silky, velvety, playful feminine voice. Holding the wireless microphone cleanly below her chin, she points her left index finger crisply forward like a playful drill instructor and drops the punchline with bold, razor-sharp comedic timing, <d>[Russian] Пока я, блядь, в постели <i>не начну командовать</i>, как сержант, нахуй!</d> Immediately closing her mouth silently as she lowers the microphone to chest height, she tilts her head with an innocent, wickedly triumphant smile and a subtle natural blink while a loud, roaring explosion of live audience laughter, cheers, and energetic applause erupts across the comedy club. End frame: tight front medium close-up of <Subject 1> centered under the spotlight, mouth closed silently, microphone lowered to chest height with a wickedly innocent triumphant smile.\n\noverall_soundscape:\nLive comedy club PA microphone voice acoustics capturing a soft, intimate, velvety feminine vocal tone with warm room resonance, light wooden stage footsteps, subtle fabric rustle of her blazer during her gestures, and quiet club air beneath her setup.\n\nnon_diegetic_music:\nN/A"
+   ],
+   "widgets_values_named": {
+    "value": "\n\nsubject_definitions:\n<Subject 1>: The young woman whose facial identity and straight jet-black chin-length bob with a centre parting come from <Picture 2>, and whose three-quarter angle and upper-body proportions come from <Picture 1>. She is bareheaded, performing onstage while holding one matte-black wireless handheld stage microphone in her right hand below her chin at collarbone height. She speaks with a soft, sweet, velvety, subtly breathy youthful feminine Russian voice in a warm low-middle register with a silky, playful, alluring timbre and smooth teasing cadence.\n<Subject 2>: A sharp fitted black blazer worn open over a simple white ribbed tank top and dark high-waisted jeans.\n<Subject 3>: One intimate dark stand-up comedy club stage with a warm overhead spotlight, an exposed dark red brick back wall, one tall wooden barstool beside one single empty chrome mic stand, and soft warm ambient club lights glowing in the out-of-focus background.\n\nsummary:\n[reference generation] A 12-second vertical 9:16 three-shot live stand-up comedy special clip inside <Subject 3> with synchronized native Russian dialogue. Opening in a playful three-quarter medium shot as bareheaded <Subject 1> in <Subject 2> charms the crowd in a sweet, velvety, alluring voice, cutting to a front medium shot for a teasing whispered beat, and finishing in a tight front medium close-up pushing in slowly on her wicked, unfiltered punchline as the audience erupts in laughter and applause.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): partially_preserved - retains facial identity and straight jet-black chin-length bob with a centre parting from <Picture 2>, and three-quarter angle and upper-body proportions from <Picture 1>, with outfit replaced by <Subject 2>.\n<Subject 2> (worn in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - fitted black blazer over a white ribbed tank top and dark high-waisted jeans.\n<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - intimate dark stand-up comedy club stage with warm overhead spotlight, dark red brick back wall, one wooden barstool, and one empty chrome mic stand.\n<Picture 1> and <Picture 2> serve only as appearance references; no frame of the target video reproduces their compositions.\n\ndetailed_description:\nVertical 9:16 live-action stand-up comedy special footage inside <Subject 3>, captured with three crisp camera angles, warm overhead stage spotlight illuminating <Subject 1> against the textured dark brick wall, rich club depth, and intimate live-show energy.\n\n[Shot 1] Three-quarter angle medium shot from stage-left panning right with small amplitude at slow speed to follow <Subject 1> wearing <Subject 2> from the waist upward as she glides two playful, poised steps across the lit stage toward the wooden barstool. Holding the matte-black wireless microphone cleanly below her chin at collarbone height in her right hand, she tilts her head coyly and brushes a strand of her straight jet-black bob lightly behind her shoulder with her natural five-fingered left hand, flashing a sweet, innocent half-smile with a subtle natural blink. Speaking into the stage mic in her soft, sweet, velvety, subtly breathy youthful feminine Russian voice with a warm low-middle register and silky alluring cadence, <Subject 1> (S1) opens playfully, <d>[Russian] Парни всегда ведутся на мой милый, <pause> ангельский голос.</d> Right after the line, she lingers with a charming, teasing sideways glance toward the darkened crowd. End frame: three-quarter medium shot of <Subject 1> by the barstool, head tilted coyly with a sweet teasing glance.\n\n[Shot 2] At 00:03.850, the camera cuts to a front medium shot from the waist upward with subtle handheld micro-sway as <Subject 1> leans gently forward toward the audience, resting her left fingertips lightly against her collarbone in mock-angelic sweetness. Keeping the wireless microphone cleanly below her chin, she drops her velvety voice into a soft, intimate, teasing murmur, <d>[Russian] Думают: <whisper>боже, какая нежная девочка.</whisper></d> She holds a delicious, quiet beat, lowering her gaze coyly for a fraction of a second before snapping her gaze sharply back up toward the crowd with a sudden wicked, mischievous smirk. End frame: front medium shot of <Subject 1> centered under the spotlight, snapping her gaze up with a mischievous smirk.\n\n[Shot 3] At 00:07.400, the camera cuts to a tight front medium close-up from the upper chest upward, pushing in with tiny amplitude at slow speed as <Subject 1> straightens up with cheeky, commanding swagger while keeping that same silky, velvety, playful feminine voice. Holding the wireless microphone cleanly below her chin, she points her left index finger crisply forward like a playful drill instructor and drops the punchline with bold, razor-sharp comedic timing, <d>[Russian] Пока я, блядь, в постели <i>не начну командовать</i>, как сержант, нахуй!</d> Immediately closing her mouth silently as she lowers the microphone to chest height, she tilts her head with an innocent, wickedly triumphant smile and a subtle natural blink while a loud, roaring explosion of live audience laughter, cheers, and energetic applause erupts across the comedy club. End frame: tight front medium close-up of <Subject 1> centered under the spotlight, mouth closed silently, microphone lowered to chest height with a wickedly innocent triumphant smile.\n\noverall_soundscape:\nLive comedy club PA microphone voice acoustics capturing a soft, intimate, velvety feminine vocal tone with warm room resonance, light wooden stage footsteps, subtle fabric rustle of her blazer during her gestures, and quiet club air beneath her setup.\n\nnon_diegetic_music:\nN/A"
+   },
+   "color": "#ffa31a"
+  },
+  {
+   "id": 129,
+   "type": "PrimitiveInt",
+   "pos": [
+    60,
+    540
+   ],
+   "size": [
+    580,
+    82
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 2,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PrimitiveInt",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "value",
+     "name": "value",
+     "type": "INT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      32,
+      34,
+      44
+     ]
+    }
+   ],
+   "title": "Seed (fixed · для нового варіанта зміни число)",
+   "widgets_values": [
+    944663000358477,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "value": 944663000358477,
+    "control_after_generate": "fixed"
+   },
+   "color": "#ffa31a"
+  },
+  {
+   "id": 981,
+   "type": "PrimitiveInt",
+   "pos": [
+    60,
+    645
+   ],
+   "size": [
+    280,
+    82
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 3,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PrimitiveInt",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "value",
+     "name": "value",
+     "type": "INT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      21,
+      33
+     ]
+    }
+   ],
+   "title": "А: кроки в малому розмірі (6)",
+   "widgets_values": [
+    6,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "value": 6,
+    "control_after_generate": "fixed"
+   },
+   "color": "#ff2bd6"
+  },
+  {
+   "id": 3028,
+   "type": "PrimitiveInt",
+   "pos": [
+    360,
+    645
+   ],
+   "size": [
+    280,
+    82
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 4,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PrimitiveInt",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "value",
+     "name": "value",
+     "type": "INT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      22
+     ]
+    }
+   ],
+   "title": "А: кроки у великому розмірі (2)",
+   "widgets_values": [
+    2,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "value": 2,
+    "control_after_generate": "fixed"
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 4004,
+   "type": "PrimitiveInt",
+   "pos": [
+    60,
+    745
+   ],
+   "size": [
+    280,
+    82
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PrimitiveInt",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "value": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "value",
+     "name": "value",
+     "type": "INT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      38,
+      48
+     ]
+    }
+   ],
+   "title": "Б / С: кроки (8) · тільки для режимів 2 і 3",
+   "widgets_values": [
+    8,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "value": 8,
+    "control_after_generate": "fixed"
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 132,
+   "type": "PrimitiveFloat",
+   "pos": [
+    360,
+    745
+   ],
+   "size": [
+    280,
+    82
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 6,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PrimitiveFloat",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "value",
+     "name": "value",
+     "type": "FLOAT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "FLOAT",
+     "name": "FLOAT",
+     "type": "FLOAT",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "title": "Тривалість (сек · 11→11.54s)",
+   "widgets_values": [
+    11
+   ],
+   "widgets_values_named": {
+    "value": 11
+   },
+   "color": "#f5ff14",
+   "bgcolor": "#e1ff00"
+  },
+  {
+   "id": 2003,
+   "type": "ResolutionSelector",
+   "pos": [
+    60,
+    850
+   ],
+   "size": [
+    280,
+    160
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "showAdvanced": true,
+   "properties": {
+    "Node name for S&R": "ResolutionSelector",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "aspect_ratio",
+     "name": "aspect_ratio",
+     "type": "COMBO",
+     "widget": {
+      "name": "aspect_ratio"
+     },
+     "link": null
+    },
+    {
+     "label": "megapixels",
+     "name": "megapixels",
+     "type": "FLOAT",
+     "widget": {
+      "name": "megapixels"
+     },
+     "link": null
+    },
+    {
+     "label": "multiple",
+     "name": "multiple",
+     "type": "INT",
+     "widget": {
+      "name": "multiple"
+     },
+     "link": null
+    },
+    {
+     "label": "preview",
+     "name": "preview",
+     "shape": 7,
+     "type": "RESOLUTION_PREVIEW",
+     "widget": {
+      "name": "preview"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "width",
+     "name": "width",
+     "type": "INT",
+     "links": [
+      6
+     ]
+    },
+    {
+     "label": "height",
+     "name": "height",
+     "type": "INT",
+     "links": [
+      7
+     ]
+    }
+   ],
+   "title": "Роздільність (1.2 Мп = 832x1504)",
+   "widgets_values": [
+    "9:16 (Portrait Widescreen)",
+    1.2,
+    32
+   ],
+   "widgets_values_named": {
+    "aspect_ratio": "9:16 (Portrait Widescreen)",
+    "megapixels": 1.2,
+    "multiple": 32
+   },
+   "color": "#f5ff14",
+   "bgcolor": "#e1ff00"
+  },
+  {
+   "id": 131,
+   "type": "ComfyMathExpression",
+   "pos": [
+    360,
+    850
+   ],
+   "size": [
+    280,
+    128
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 18,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "ComfyMathExpression",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "expression",
+     "name": "expression",
+     "type": "STRING",
+     "widget": {
+      "name": "expression"
+     },
+     "link": null
+    },
+    {
+     "name": "values",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "label": "values.a",
+     "name": "values.a",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": 3
+    },
+    {
+     "label": "values.b",
+     "name": "values.b",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "FLOAT",
+     "name": "FLOAT",
+     "type": "FLOAT",
+     "links": []
+    },
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      8
+     ]
+    },
+    {
+     "label": "BOOL",
+     "name": "BOOL",
+     "type": "BOOLEAN",
+     "links": []
+    }
+   ],
+   "title": "Секунди → Кадри (17k+5)",
+   "widgets_values": [
+    "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+   ],
+   "widgets_values_named": {
+    "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 137,
+   "type": "LoadImage",
+   "pos": [
+    700,
+    100
+   ],
+   "size": [
+    270,
+    380
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 8,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "LoadImage",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {},
+    "guhaiImageValue": "c011dc2115bdfb7395d4ea3d903d8255dd531245736bb758526fdd901c3781e1.png"
+   },
+   "inputs": [
+    {
+     "label": "image",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "label": "upload",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      11
+     ]
+    },
+    {
+     "label": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "title": "Picture 1 (Обличчя / Основне)",
+   "widgets_values": [
+    "c011dc2115bdfb7395d4ea3d903d8255dd531245736bb758526fdd901c3781e1.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "c011dc2115bdfb7395d4ea3d903d8255dd531245736bb758526fdd901c3781e1.png",
+    "upload": "image"
+   },
+   "color": "#3d8bff"
+  },
+  {
+   "id": 723,
+   "type": "LoadImage",
+   "pos": [
+    990,
+    100
+   ],
+   "size": [
+    270,
+    380
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 9,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "LoadImage",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {},
+    "guhaiImageValue": "ee50c99ea64930192d3269d7427f9db73a9299b71c19d8eecc94578f2cbfad55.jpeg"
+   },
+   "inputs": [
+    {
+     "label": "image",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "label": "upload",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      12
+     ]
+    },
+    {
+     "label": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "title": "Picture 2 (Додатковий ракурс)",
+   "widgets_values": [
+    "ee50c99ea64930192d3269d7427f9db73a9299b71c19d8eecc94578f2cbfad55.jpeg",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "ee50c99ea64930192d3269d7427f9db73a9299b71c19d8eecc94578f2cbfad55.jpeg",
+    "upload": "image"
+   },
+   "color": "#3d8bff"
+  },
+  {
+   "id": 727,
+   "type": "LoadImage",
+   "pos": [
+    1280,
+    100
+   ],
+   "size": [
+    270,
+    380
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 10,
+   "mode": 2,
+   "properties": {
+    "Node name for S&R": "LoadImage",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {},
+    "guhaiImageValue": "None"
+   },
+   "inputs": [
+    {
+     "label": "image",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "label": "upload",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      13
+     ]
+    },
+    {
+     "label": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "title": "Picture 3 (ВИМКНЕНО · Ctrl+M)",
+   "widgets_values": [
+    "None",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "None",
+    "upload": "image"
+   },
+   "color": "#3d8bff"
+  },
+  {
+   "id": 3027,
+   "type": "MarkdownNote",
+   "pos": [
+    700,
+    520
+   ],
+   "size": [
+    850,
+    490
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "properties": {
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [],
+   "outputs": [],
+   "title": "V17 · що змінено",
+   "widgets_values": [
+    "### V17: режими А, Б, С на місці\n**Для А і Б**\n- tau 4 -> 1.3, end_percent 1 -> 0.8: останній крок на повній увазі, там домальовуються очі.\n- Seed fixed, щоб порівнювати чесно.\n\n**Режим А (1)**\n- Кроки 4+4 -> 6+2: повільних кроків у великому розмірі вдвічі менше.\n- Окремий семплер euler. Інший SelfLift не приймає, буде помилка.\n\n**Режим Б (2)**\n- lcm + simple, як радять автори DMAD. Кроки міняй у полі \"Б / С: кроки\".\n\n### Якщо\n- Очі ще пливуть: tau 0.8, end_percent 0.7 (довше).\n- В режимі Б гірший звук чи рух: sampler euler, scheduler beta57, як було.\n- А досі довгий: в upscaler_model вибери версію з fp16, якщо вона є у списку."
+   ],
+   "widgets_values_named": {
+    "text": "### V17: режими А, Б, С на місці\n**Для А і Б**\n- tau 4 -> 1.3, end_percent 1 -> 0.8: останній крок на повній увазі, там домальовуються очі.\n- Seed fixed, щоб порівнювати чесно.\n\n**Режим А (1)**\n- Кроки 4+4 -> 6+2: повільних кроків у великому розмірі вдвічі менше.\n- Окремий семплер euler. Інший SelfLift не приймає, буде помилка.\n\n**Режим Б (2)**\n- lcm + simple, як радять автори DMAD. Кроки міняй у полі \"Б / С: кроки\".\n\n### Якщо\n- Очі ще пливуть: tau 0.8, end_percent 0.7 (довше).\n- В режимі Б гірший звук чи рух: sampler euler, scheduler beta57, як було.\n- А досі довгий: в upscaler_model вибери версію з fp16, якщо вона є у списку."
+   },
+   "color": "#a1ff2b",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 1262,
+   "type": "UNETLoader",
+   "pos": [
+    1610,
+    100
+   ],
+   "size": [
+    560,
+    90
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 12,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "UNETLoader",
+    "cnr_id": "comfy-core",
+    "models": [
+     {
+      "name": "PRISM_DMAD.safetensors",
+      "directory": "diffusion_models",
+      "url": ""
+     }
+    ],
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "unet_name",
+     "name": "unet_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "unet_name"
+     },
+     "link": null
+    },
+    {
+     "label": "weight_dtype",
+     "name": "weight_dtype",
+     "type": "COMBO",
+     "widget": {
+      "name": "weight_dtype"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      15
+     ]
+    }
+   ],
+   "title": "MiniMax H3 UNET (PRISM_DMAD)",
+   "widgets_values": [
+    "PRISM_DMAD.safetensors",
+    "default"
+   ],
+   "widgets_values_named": {
+    "unet_name": "PRISM_DMAD.safetensors",
+    "weight_dtype": "default"
+   },
+   "color": "#9d6bff"
+  },
+  {
+   "id": 128,
+   "type": "CLIPLoader",
+   "pos": [
+    1610,
+    210
+   ],
+   "size": [
+    560,
+    110
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 13,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "CLIPLoader",
+    "cnr_id": "comfy-core",
+    "models": [
+     {
+      "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "directory": "text_encoders",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors"
+     }
+    ],
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "clip_name",
+     "name": "clip_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "clip_name"
+     },
+     "link": null
+    },
+    {
+     "label": "type",
+     "name": "type",
+     "type": "COMBO",
+     "widget": {
+      "name": "type"
+     },
+     "link": null
+    },
+    {
+     "label": "device",
+     "name": "device",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "device"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "CLIP",
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      4
+     ]
+    }
+   ],
+   "title": "MiniMax H3 CLIP (Qwen3-VL 32B nvfp4)",
+   "widgets_values": [
+    "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "minimax",
+    "default"
+   ],
+   "widgets_values_named": {
+    "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "type": "minimax",
+    "device": "default"
+   },
+   "color": "#9d6bff"
+  },
+  {
+   "id": 119,
+   "type": "VAELoader",
+   "pos": [
+    1610,
+    340
+   ],
+   "size": [
+    560,
+    70
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 14,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "VAELoader",
+    "cnr_id": "comfy-core",
+    "models": [
+     {
+      "name": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "directory": "vae",
+      "url": ""
+     }
+    ],
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "vae_name",
+     "name": "vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "VAE",
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      9,
+      28,
+      61
+     ]
+    }
+   ],
+   "title": "Video VAE (fp16)",
+   "widgets_values": [
+    "minimax_h3_video_vae_fp16.safetensors"
+   ],
+   "widgets_values_named": {
+    "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+   },
+   "color": "#9d6bff"
+  },
+  {
+   "id": 120,
+   "type": "VAELoader",
+   "pos": [
+    1610,
+    430
+   ],
+   "size": [
+    560,
+    70
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 15,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "VAELoader",
+    "cnr_id": "comfy-core",
+    "models": [
+     {
+      "name": "minimax_h3_audio_vae_fp32.safetensors",
+      "directory": "vae",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors"
+     }
+    ],
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "vae_name",
+     "name": "vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "VAE",
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      10,
+      63
+     ]
+    }
+   ],
+   "title": "Audio VAE (FP32)",
+   "widgets_values": [
+    "minimax_h3_audio_vae_fp32.safetensors"
+   ],
+   "widgets_values_named": {
+    "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+   },
+   "color": "#9d6bff"
+  },
+  {
+   "id": 1125,
+   "type": "ModelAttentionBackend",
+   "pos": [
+    1610,
+    520
+   ],
+   "size": [
+    560,
+    70
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 19,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "ModelAttentionBackend",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 15
+    },
+    {
+     "label": "attention",
+     "name": "attention",
+     "type": "COMBO",
+     "widget": {
+      "name": "attention"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      16
+     ]
+    }
+   ],
+   "title": "Attention Backend (comfy kitchen · fallback для sol-attn)",
+   "widgets_values": [
+    "comfy kitchen attention"
+   ],
+   "widgets_values_named": {
+    "attention": "comfy kitchen attention"
+   },
+   "color": "#9d6bff"
+  },
+  {
+   "id": 3017,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    1630,
+    610
+   ],
+   "size": [
+    560,
+    90
+   ],
+   "flags": {},
+   "order": 25,
+   "mode": 4,
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "widget_ue_connectable": {
+     "lora_name": true,
+     "strength_model": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 16
+    },
+    {
+     "label": "lora_name",
+     "name": "lora_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name"
+     },
+     "link": null
+    },
+    {
+     "label": "strength_model",
+     "name": "strength_model",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_model"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      17
+     ]
+    }
+   ],
+   "title": "LoRA 1 (вимкнено · Ctrl+B)",
+   "widgets_values": [
+    "H3电影感V2.safetensors",
+    0.7
+   ],
+   "widgets_values_named": {
+    "lora_name": "H3电影感V2.safetensors",
+    "strength_model": 0.7
+   },
+   "color": "#9d6bff",
+   "bgcolor": "#353535"
+  },
+  {
+   "id": 3022,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    1610,
+    720
+   ],
+   "size": [
+    560,
+    90
+   ],
+   "flags": {
+    "disabled": false
+   },
+   "order": 27,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {
+     "lora_name": true,
+     "strength_model": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 17
+    },
+    {
+     "label": "lora_name",
+     "name": "lora_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name"
+     },
+     "link": null
+    },
+    {
+     "label": "strength_model",
+     "name": "strength_model",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_model"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      18
+     ]
+    }
+   ],
+   "title": "LoRA 2 (твоя · 0.7)",
+   "widgets_values": [
+    "pussy4nus-000035.safetensors",
+    0.7
+   ],
+   "widgets_values_named": {
+    "lora_name": "pussy4nus-000035.safetensors",
+    "strength_model": 0.7
+   },
+   "color": "#9d6bff"
+  },
+  {
+   "id": 1774,
+   "type": "MiniMaxH3SigmaShift",
+   "pos": [
+    1610,
+    830
+   ],
+   "size": [
+    560,
+    85
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 29,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "MiniMaxH3SigmaShift",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 18
+    },
+    {
+     "label": "shift_video",
+     "name": "shift_video",
+     "type": "FLOAT",
+     "widget": {
+      "name": "shift_video"
+     },
+     "link": null
+    },
+    {
+     "label": "shift_audio",
+     "name": "shift_audio",
+     "type": "FLOAT",
+     "widget": {
+      "name": "shift_audio"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      19,
+      20
+     ]
+    }
+   ],
+   "title": "SigmaShift (12 / 3)",
+   "widgets_values": [
+    12,
+    3
+   ],
+   "widgets_values_named": {
+    "shift_video": 12,
+    "shift_audio": 3
+   },
+   "color": "#9d6bff"
+  },
+  {
+   "id": 1775,
+   "type": "BlockSparseAttention",
+   "pos": [
+    1610,
+    935
+   ],
+   "size": [
+    560,
+    260
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 30,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "BlockSparseAttention",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 19
+    },
+    {
+     "label": "selection",
+     "name": "selection",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "selection"
+     },
+     "link": null
+    },
+    {
+     "label": "start_percent",
+     "name": "start_percent",
+     "type": "FLOAT",
+     "widget": {
+      "name": "start_percent"
+     },
+     "link": null
+    },
+    {
+     "label": "end_percent",
+     "name": "end_percent",
+     "type": "FLOAT",
+     "widget": {
+      "name": "end_percent"
+     },
+     "link": null
+    },
+    {
+     "label": "dense_blocks",
+     "name": "dense_blocks",
+     "type": "STRING",
+     "widget": {
+      "name": "dense_blocks"
+     },
+     "link": null
+    },
+    {
+     "label": "min_tokens",
+     "name": "min_tokens",
+     "type": "INT",
+     "widget": {
+      "name": "min_tokens"
+     },
+     "link": null
+    },
+    {
+     "label": "extra_tokens",
+     "name": "extra_tokens",
+     "type": "INT",
+     "widget": {
+      "name": "extra_tokens"
+     },
+     "link": null
+    },
+    {
+     "label": "sink_conditioning",
+     "name": "sink_conditioning",
+     "type": "COMBO",
+     "widget": {
+      "name": "sink_conditioning"
+     },
+     "link": null
+    },
+    {
+     "label": "verbose",
+     "name": "verbose",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "verbose"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      23,
+      25,
+      35,
+      37
+     ]
+    }
+   ],
+   "title": "sol-attn для А і Б (tau 1.3 · останній крок повний)",
+   "widgets_values": [
+    "sol-attn",
+    1.3,
+    0.2,
+    0.8,
+    "0-2, 47-49",
+    12288,
+    256,
+    "exact_kv_and_rows",
+    false
+   ],
+   "widgets_values_named": {
+    "selection": "sol-attn",
+    "selection.tau": 1.3,
+    "start_percent": 0.2,
+    "end_percent": 0.8,
+    "dense_blocks": "0-2, 47-49",
+    "min_tokens": 12288,
+    "extra_tokens": 256,
+    "sink_conditioning": "exact_kv_and_rows",
+    "verbose": false
+   },
+   "color": "#ff2bd6"
+  },
+  {
+   "id": 3020,
+   "type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+   "pos": [
+    1610,
+    1215
+   ],
+   "size": [
+    560,
+    60
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 31,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+    "cnr_id": "comfyui-kjnodes",
+    "ver": "60cd6bc1870db94c6eeb05fbe455147a8e91c4e9",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 20
+    }
+   ],
+   "outputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      45,
+      47
+     ]
+    }
+   ],
+   "title": "SageAttention Patch (ТІЛЬКИ Path C · не ламає sol-attn)",
+   "color": "#9d6bff"
+  },
+  {
+   "id": 1487,
+   "type": "MiniMaxH3ReferenceToVideo",
+   "pos": [
+    60,
+    1080
+   ],
+   "size": [
+    420,
+    420
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 26,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {
+      "width": true,
+      "length": true,
+      "prompt": true,
+      "height": true
+     },
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {
+     "width": true,
+     "length": true,
+     "prompt": true,
+     "height": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "clip",
+     "name": "clip",
+     "type": "CLIP",
+     "link": 4
+    },
+    {
+     "label": "prompt",
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": 5
+    },
+    {
+     "label": "width",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": 6
+    },
+    {
+     "label": "height",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": 7
+    },
+    {
+     "label": "length",
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": 8
+    },
+    {
+     "label": "ref_image_size",
+     "name": "ref_image_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_image_size"
+     },
+     "link": null
+    },
+    {
+     "label": "vae",
+     "name": "vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": 9
+    },
+    {
+     "label": "audio_vae",
+     "name": "audio_vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": 10
+    },
+    {
+     "name": "ref_images",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "label": "ref_images.ref_image_0",
+     "name": "ref_images.ref_image_0",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 11
+    },
+    {
+     "label": "ref_images.ref_image_1",
+     "name": "ref_images.ref_image_1",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 12
+    },
+    {
+     "label": "ref_images.ref_image_2",
+     "name": "ref_images.ref_image_2",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 13
+    },
+    {
+     "label": "ref_images.ref_image_3",
+     "name": "ref_images.ref_image_3",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_videos",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "label": "ref_videos.ref_video_0",
+     "name": "ref_videos.ref_video_0",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "label": "ref_video_audios.ref_video_audio_0",
+     "name": "ref_video_audios.ref_video_audio_0",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "label": "ref_audios.ref_audio_0",
+     "name": "ref_audios.ref_audio_0",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "positive",
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      14,
+      26,
+      36,
+      46
+     ]
+    },
+    {
+     "label": "LATENT",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      29,
+      43,
+      53
+     ]
+    }
+   ],
+   "title": "MiniMax H3 · ПРОМПТ + 3 ФОТО",
+   "widgets_values": [
+    "",
+    864,
+    480,
+    124,
+    "max"
+   ],
+   "widgets_values_named": {
+    "prompt": "",
+    "width": 864,
+    "height": 480,
+    "length": 124,
+    "ref_image_size": "max"
+   },
+   "color": "#ffa31a"
+  },
+  {
+   "id": 3024,
+   "type": "ConditioningZeroOut",
+   "pos": [
+    60,
+    1520
+   ],
+   "size": [
+    280,
+    60
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 28,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "ConditioningZeroOut",
+    "cnr_id": "comfy-core",
+    "ver": "0.41.0",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {},
+    "ttNbgOverride": {
+     "bgcolor": "#533",
+     "groupcolor": "#A88",
+     "color": "#322"
+    }
+   },
+   "inputs": [
+    {
+     "label": "conditioning",
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 14
+    }
+   ],
+   "outputs": [
+    {
+     "label": "CONDITIONING",
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      27
+     ]
+    }
+   ],
+   "title": "Negative (ZeroOut для SelfLift)",
+   "color": "#00e5ff"
+  },
+  {
+   "id": 977,
+   "type": "KSamplerSelect",
+   "pos": [
+    360,
+    1520
+   ],
+   "size": [
+    280,
+    60
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 16,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "KSamplerSelect",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "sampler_name",
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "SAMPLER",
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      41,
+      51
+     ]
+    }
+   ],
+   "title": "Б / С · Sampler (lcm)",
+   "widgets_values": [
+    "lcm"
+   ],
+   "widgets_values_named": {
+    "sampler_name": "lcm"
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 4002,
+   "type": "ComfyMathExpression",
+   "pos": [
+    60,
+    1605
+   ],
+   "size": [
+    280,
+    128
+   ],
+   "flags": {},
+   "order": 20,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "ComfyMathExpression",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "expression": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "expression",
+     "name": "expression",
+     "type": "STRING",
+     "widget": {
+      "name": "expression"
+     },
+     "link": null
+    },
+    {
+     "name": "values",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "label": "values.a",
+     "name": "values.a",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": 1
+    },
+    {
+     "name": "values.b",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "FLOAT",
+     "name": "FLOAT",
+     "type": "FLOAT",
+     "links": []
+    },
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "label": "BOOL",
+     "name": "BOOL",
+     "type": "BOOLEAN",
+     "links": [
+      57
+     ]
+    }
+   ],
+   "title": "is_Path_A (a == 1)",
+   "widgets_values": [
+    "a == 1"
+   ],
+   "widgets_values_named": {
+    "expression": "a == 1"
+   },
+   "color": "#ff2bd6"
+  },
+  {
+   "id": 4003,
+   "type": "ComfyMathExpression",
+   "pos": [
+    360,
+    1605
+   ],
+   "size": [
+    280,
+    128
+   ],
+   "flags": {},
+   "order": 21,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "ComfyMathExpression",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "expression": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "expression",
+     "name": "expression",
+     "type": "STRING",
+     "widget": {
+      "name": "expression"
+     },
+     "link": null
+    },
+    {
+     "name": "values",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "label": "values.a",
+     "name": "values.a",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": 2
+    },
+    {
+     "name": "values.b",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "FLOAT",
+     "name": "FLOAT",
+     "type": "FLOAT",
+     "links": []
+    },
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "label": "BOOL",
+     "name": "BOOL",
+     "type": "BOOLEAN",
+     "links": [
+      54
+     ]
+    }
+   ],
+   "title": "is_Path_B (a == 2)",
+   "widgets_values": [
+    "a == 2"
+   ],
+   "widgets_values_named": {
+    "expression": "a == 2"
+   },
+   "color": "#ff2bd6"
+  },
+  {
+   "id": 3029,
+   "type": "ComfyMathExpression",
+   "pos": [
+    700,
+    1080
+   ],
+   "size": [
+    340,
+    148
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 22,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "ComfyMathExpression",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "expression",
+     "name": "expression",
+     "type": "STRING",
+     "widget": {
+      "name": "expression"
+     },
+     "link": null
+    },
+    {
+     "name": "values",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "label": "values.a",
+     "name": "values.a",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": 21
+    },
+    {
+     "label": "values.b",
+     "name": "values.b",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": 22
+    },
+    {
+     "name": "values.c",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "FLOAT",
+     "name": "FLOAT",
+     "type": "FLOAT",
+     "links": []
+    },
+    {
+     "label": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      24
+     ]
+    },
+    {
+     "label": "BOOL",
+     "name": "BOOL",
+     "type": "BOOLEAN",
+     "links": []
+    }
+   ],
+   "title": "A · Автосума кроків (a + b = 8)",
+   "widgets_values": [
+    "max(1, a + b)"
+   ],
+   "widgets_values_named": {
+    "expression": "max(1, a + b)"
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 1132,
+   "type": "BasicScheduler",
+   "pos": [
+    700,
+    1258
+   ],
+   "size": [
+    340,
+    115
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 32,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "BasicScheduler",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 23
+    },
+    {
+     "label": "scheduler",
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "label": "steps",
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": 24
+    },
+    {
+     "label": "denoise",
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "SIGMAS",
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      31
+     ]
+    }
+   ],
+   "title": "A · Scheduler (simple · 8 steps)",
+   "widgets_values": [
+    "simple",
+    8,
+    1
+   ],
+   "widgets_values_named": {
+    "scheduler": "simple",
+    "steps": 8,
+    "denoise": 1
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 3026,
+   "type": "SelfLiftH3Sampler",
+   "pos": [
+    1060,
+    1080
+   ],
+   "size": [
+    480,
+    440
+   ],
+   "flags": {},
+   "order": 37,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "SelfLiftH3Sampler",
+    "cnr_id": "comfyui-workflow-encrypt",
+    "ver": "1.0.0",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {
+     "w_min": true,
+     "upscaler_model": true,
+     "seed": true,
+     "upscaler_unload": true,
+     "cfg": true,
+     "w_max": true,
+     "rho": true,
+     "transition_step": true,
+     "lowres_scale": true,
+     "highres_tiling": true
+    },
+    "ttNbgOverride": {
+     "bgcolor": "#533",
+     "groupcolor": "#A88",
+     "color": "#322"
+    }
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 25
+    },
+    {
+     "label": "positive",
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 26
+    },
+    {
+     "label": "negative",
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 27
+    },
+    {
+     "label": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 28
+    },
+    {
+     "label": "latent_image",
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 29
+    },
+    {
+     "label": "sampler",
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 30
+    },
+    {
+     "label": "sigmas",
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 31
+    },
+    {
+     "label": "seed",
+     "name": "seed",
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": 32
+    },
+    {
+     "label": "cfg",
+     "name": "cfg",
+     "type": "FLOAT",
+     "widget": {
+      "name": "cfg"
+     },
+     "link": null
+    },
+    {
+     "label": "transition_step",
+     "name": "transition_step",
+     "type": "INT",
+     "widget": {
+      "name": "transition_step"
+     },
+     "link": 33
+    },
+    {
+     "label": "lowres_scale",
+     "name": "lowres_scale",
+     "type": "FLOAT",
+     "widget": {
+      "name": "lowres_scale"
+     },
+     "link": null
+    },
+    {
+     "label": "rho",
+     "name": "rho",
+     "type": "FLOAT",
+     "widget": {
+      "name": "rho"
+     },
+     "link": null
+    },
+    {
+     "label": "w_min",
+     "name": "w_min",
+     "type": "FLOAT",
+     "widget": {
+      "name": "w_min"
+     },
+     "link": null
+    },
+    {
+     "label": "w_max",
+     "name": "w_max",
+     "type": "FLOAT",
+     "widget": {
+      "name": "w_max"
+     },
+     "link": null
+    },
+    {
+     "label": "upscaler_model",
+     "name": "upscaler_model",
+     "type": "COMBO",
+     "widget": {
+      "name": "upscaler_model"
+     },
+     "link": null
+    },
+    {
+     "label": "model_hires",
+     "name": "model_hires",
+     "shape": 7,
+     "type": "MODEL",
+     "link": null
+    },
+    {
+     "label": "highres_tiling",
+     "name": "highres_tiling",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "highres_tiling"
+     },
+     "link": null
+    },
+    {
+     "label": "upscaler_unload",
+     "name": "upscaler_unload",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "upscaler_unload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "LATENT",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      59
+     ]
+    }
+   ],
+   "title": "РЕЖИМ А · SelfLift (0.7x)",
+   "widgets_values": [
+    424242424242,
+    "fixed",
+    1,
+    6,
+    0.7,
+    0,
+    0.5,
+    1,
+    "h3_upscaler_lms_v0.1_fp32.safetensors",
+    false,
+    true
+   ],
+   "widgets_values_named": {
+    "seed": 424242424242,
+    "control_after_generate": "fixed",
+    "cfg": 1,
+    "transition_step": 6,
+    "lowres_scale": 0.7,
+    "rho": 0,
+    "w_min": 0.5,
+    "w_max": 1,
+    "upscaler_model": "h3_upscaler_lms_v0.1_fp32.safetensors",
+    "highres_tiling": false,
+    "upscaler_unload": true
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 4010,
+   "type": "RandomNoise",
+   "pos": [
+    700,
+    1580
+   ],
+   "size": [
+    260,
+    82
+   ],
+   "flags": {},
+   "order": 23,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "RandomNoise",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "noise_seed": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "noise_seed",
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": 34
+    }
+   ],
+   "outputs": [
+    {
+     "label": "NOISE",
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      39
+     ]
+    }
+   ],
+   "title": "B · Noise (спільний Seed)",
+   "widgets_values": [
+    0,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "noise_seed": 0,
+    "control_after_generate": "fixed"
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 4011,
+   "type": "BasicGuider",
+   "pos": [
+    700,
+    1680
+   ],
+   "size": [
+    268.93125,
+    60
+   ],
+   "flags": {},
+   "order": 33,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "BasicGuider",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 35
+    },
+    {
+     "label": "conditioning",
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 36
+    }
+   ],
+   "outputs": [
+    {
+     "label": "GUIDER",
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      40
+     ]
+    }
+   ],
+   "title": "B · BasicGuider (sol-attn · CFG 1.0)",
+   "color": "#00e5ff"
+  },
+  {
+   "id": 4012,
+   "type": "BasicScheduler",
+   "pos": [
+    980,
+    1580
+   ],
+   "size": [
+    260,
+    115
+   ],
+   "flags": {},
+   "order": 34,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "BasicScheduler",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "scheduler": true,
+     "denoise": true,
+     "steps": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 37
+    },
+    {
+     "label": "scheduler",
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "label": "steps",
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": 38
+    },
+    {
+     "label": "denoise",
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "SIGMAS",
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      42
+     ]
+    }
+   ],
+   "title": "B · Scheduler (simple · 8 steps)",
+   "widgets_values": [
+    "simple",
+    8,
+    1
+   ],
+   "widgets_values_named": {
+    "scheduler": "simple",
+    "steps": 8,
+    "denoise": 1
+   },
+   "color": "#00e5ff"
+  },
+  {
+   "id": 4013,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    1260,
+    1580
+   ],
+   "size": [
+    322.9009765625,
+    130
+   ],
+   "flags": {},
+   "order": 38,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "noise",
+     "name": "noise",
+     "type": "NOISE",
+     "link": 39
+    },
+    {
+     "label": "guider",
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 40
+    },
+    {
+     "label": "sampler",
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 41
+    },
+    {
+     "label": "sigmas",
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 42
+    },
+    {
+     "label": "latent_image",
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 43
+    }
+   ],
+   "outputs": [
+    {
+     "label": "output",
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      56
+     ]
+    },
+    {
+     "label": "denoised_output",
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "title": "PATH B · 1-Pass sol-attn (БЕЗ апскейлера)",
+   "color": "#00e5ff"
+  },
+  {
+   "id": 4020,
+   "type": "RandomNoise",
+   "pos": [
+    700,
+    1790
+   ],
+   "size": [
+    260,
+    82
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "RandomNoise",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "noise_seed": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "noise_seed",
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": 44
+    }
+   ],
+   "outputs": [
+    {
+     "label": "NOISE",
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      49
+     ]
+    }
+   ],
+   "title": "C · Noise (спільний Seed)",
+   "widgets_values": [
+    0,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "noise_seed": 0,
+    "control_after_generate": "fixed"
+   },
+   "color": "#ffa31a"
+  },
+  {
+   "id": 4021,
+   "type": "BasicGuider",
+   "pos": [
+    700,
+    1890
+   ],
+   "size": [
+    279.0279296875,
+    60
+   ],
+   "flags": {},
+   "order": 35,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "BasicGuider",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 45
+    },
+    {
+     "label": "conditioning",
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 46
+    }
+   ],
+   "outputs": [
+    {
+     "label": "GUIDER",
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      50
+     ]
+    }
+   ],
+   "title": "C · BasicGuider (SageAttn · CFG 1.0)",
+   "color": "#ffa31a"
+  },
+  {
+   "id": 4022,
+   "type": "BasicScheduler",
+   "pos": [
+    980,
+    1790
+   ],
+   "size": [
+    260,
+    115
+   ],
+   "flags": {},
+   "order": 36,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "BasicScheduler",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "scheduler": true,
+     "denoise": true,
+     "steps": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 47
+    },
+    {
+     "label": "scheduler",
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "label": "steps",
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": 48
+    },
+    {
+     "label": "denoise",
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "SIGMAS",
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      52
+     ]
+    }
+   ],
+   "title": "C · Scheduler (simple · 8 steps)",
+   "widgets_values": [
+    "simple",
+    8,
+    1
+   ],
+   "widgets_values_named": {
+    "scheduler": "simple",
+    "steps": 8,
+    "denoise": 1
+   },
+   "color": "#ffa31a"
+  },
+  {
+   "id": 4023,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    1260,
+    1790
+   ],
+   "size": [
+    306.31015625,
+    130
+   ],
+   "flags": {},
+   "order": 39,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "noise",
+     "name": "noise",
+     "type": "NOISE",
+     "link": 49
+    },
+    {
+     "label": "guider",
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 50
+    },
+    {
+     "label": "sampler",
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 51
+    },
+    {
+     "label": "sigmas",
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 52
+    },
+    {
+     "label": "latent_image",
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 53
+    }
+   ],
+   "outputs": [
+    {
+     "label": "output",
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      55
+     ]
+    },
+    {
+     "label": "denoised_output",
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "title": "PATH C · 1-Pass SageAttn (БЕЗ sol-attn)",
+   "color": "#ffa31a"
+  },
+  {
+   "id": 4030,
+   "type": "ComfySwitchNode",
+   "pos": [
+    1610,
+    1400
+   ],
+   "size": [
+    260,
+    100
+   ],
+   "flags": {},
+   "order": 40,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "ComfySwitchNode",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "switch": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "switch",
+     "name": "switch",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "switch"
+     },
+     "link": 54
+    },
+    {
+     "label": "on_false",
+     "name": "on_false",
+     "shape": 7,
+     "type": "LATENT",
+     "link": 55
+    },
+    {
+     "label": "on_true",
+     "name": "on_true",
+     "shape": 7,
+     "type": "LATENT",
+     "link": 56
+    }
+   ],
+   "outputs": [
+    {
+     "label": "output",
+     "name": "output",
+     "type": "*",
+     "links": [
+      58
+     ]
+    }
+   ],
+   "title": "Lazy Switch: B (true) / C (false)",
+   "widgets_values": [
+    false
+   ],
+   "widgets_values_named": {
+    "switch": false
+   },
+   "color": "#ff2bd6"
+  },
+  {
+   "id": 4031,
+   "type": "ComfySwitchNode",
+   "pos": [
+    1910,
+    1400
+   ],
+   "size": [
+    260.4,
+    100
+   ],
+   "flags": {},
+   "order": 41,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "ComfySwitchNode",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "widget_ue_connectable": {
+     "switch": true
+    }
+   },
+   "inputs": [
+    {
+     "label": "switch",
+     "name": "switch",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "switch"
+     },
+     "link": 57
+    },
+    {
+     "label": "on_false",
+     "name": "on_false",
+     "shape": 7,
+     "type": "LATENT",
+     "link": 58
+    },
+    {
+     "label": "on_true",
+     "name": "on_true",
+     "shape": 7,
+     "type": "*",
+     "link": 59
+    }
+   ],
+   "outputs": [
+    {
+     "label": "output",
+     "name": "output",
+     "type": "*",
+     "links": [
+      60,
+      62
+     ]
+    }
+   ],
+   "title": "Lazy Switch: A (true) / B|C (false)",
+   "widgets_values": [
+    false
+   ],
+   "widgets_values_named": {
+    "switch": false
+   },
+   "color": "#ff2bd6"
+  },
+  {
+   "id": 948,
+   "type": "VAEDecode",
+   "pos": [
+    1610,
+    1580
+   ],
+   "size": [
+    260,
+    80
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 42,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "VAEDecode",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "samples",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 60
+    },
+    {
+     "label": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 61
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      64
+     ]
+    }
+   ],
+   "title": "VAE Decode (Відео · internal tile)",
+   "color": "#00e5ff"
+  },
+  {
+   "id": 980,
+   "type": "VAEDecodeAudio",
+   "pos": [
+    1910,
+    1580
+   ],
+   "size": [
+    260,
+    80
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 43,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "VAEDecodeAudio",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "samples",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 62
+    },
+    {
+     "label": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 63
+    }
+   ],
+   "outputs": [
+    {
+     "label": "AUDIO",
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      65
+     ]
+    }
+   ],
+   "title": "VAE Decode (Звук · FP32)",
+   "color": "#00e5ff"
+  },
+  {
+   "id": 1332,
+   "type": "VHS_VideoCombine",
+   "pos": [
+    2240,
+    141.5
+   ],
+   "size": [
+    520,
+    1247
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 44,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "VHS_VideoCombine",
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 64
+    },
+    {
+     "label": "frame_rate",
+     "name": "frame_rate",
+     "type": "FLOAT",
+     "widget": {
+      "name": "frame_rate"
+     },
+     "link": null
+    },
+    {
+     "label": "loop_count",
+     "name": "loop_count",
+     "type": "INT",
+     "widget": {
+      "name": "loop_count"
+     },
+     "link": null
+    },
+    {
+     "label": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "label": "format",
+     "name": "format",
+     "type": "COMBO",
+     "widget": {
+      "name": "format"
+     },
+     "link": null
+    },
+    {
+     "label": "pingpong",
+     "name": "pingpong",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "pingpong"
+     },
+     "link": null
+    },
+    {
+     "label": "save_output",
+     "name": "save_output",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "save_output"
+     },
+     "link": null
+    },
+    {
+     "label": "audio",
+     "name": "audio",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": 65
+    },
+    {
+     "label": "meta_batch",
+     "name": "meta_batch",
+     "shape": 7,
+     "type": "VHS_BatchManager",
+     "link": null
+    },
+    {
+     "label": "vae",
+     "name": "vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": null
+    },
+    {
+     "label": "no_preview",
+     "name": "no_preview",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "no_preview"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "Filenames",
+     "name": "Filenames",
+     "type": "VHS_FILENAMES",
+     "links": []
+    }
+   ],
+   "title": "ФІНАЛЬНЕ ВІДЕО",
+   "widgets_values": {
+    "frame_rate": 24,
+    "loop_count": 0,
+    "filename_prefix": "H3_V17",
+    "format": "video/h264-mp4",
+    "pix_fmt": "yuv420p",
+    "crf": 19,
+    "save_metadata": false,
+    "trim_to_audio": false,
+    "pingpong": false,
+    "save_output": true,
+    "no_preview": false,
+    "videopreview": {
+     "paused": false,
+     "hidden": false,
+     "params": {
+      "storageProvider": "cos",
+      "metadata": {
+       "duration": 11.541666666666666,
+       "kind": "video",
+       "frame_count": 277,
+       "width": 768,
+       "fps": 24,
+       "height": 1344
+      },
+      "cos_url": "https://rh-hk-images.xiaoyaoyou.com//0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4",
+      "workflow": "H3_PRISM_ABC_00002_p80.png",
+      "format": "video/h264-mp4",
+      "subfolder": "",
+      "label": "Normal",
+      "type": "output",
+      "frame_rate": 24,
+      "bucket": "rh-hk-images-1252422369",
+      "score": 60,
+      "filename": "H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4",
+      "fullpath": "/data/ComfyUI/personal/0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio.mp4",
+      "objectKey": "0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4"
+     }
+    }
+   },
+   "widgets_values_named": {
+    "frame_rate": 24,
+    "loop_count": 0,
+    "filename_prefix": "H3_V17",
+    "format": "video/h264-mp4",
+    "pix_fmt": "yuv420p",
+    "crf": 19,
+    "save_metadata": false,
+    "trim_to_audio": false,
+    "pingpong": false,
+    "save_output": true,
+    "no_preview": false,
+    "videopreview": {
+     "paused": false,
+     "hidden": false,
+     "params": {
+      "storageProvider": "cos",
+      "metadata": {
+       "duration": 11.541666666666666,
+       "kind": "video",
+       "frame_count": 277,
+       "width": 768,
+       "fps": 24,
+       "height": 1344
+      },
+      "cos_url": "https://rh-hk-images.xiaoyaoyou.com//0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4",
+      "workflow": "H3_PRISM_ABC_00002_p80.png",
+      "format": "video/h264-mp4",
+      "subfolder": "",
+      "label": "Normal",
+      "type": "output",
+      "frame_rate": 24,
+      "bucket": "rh-hk-images-1252422369",
+      "score": 60,
+      "filename": "H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4",
+      "fullpath": "/data/ComfyUI/personal/0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio.mp4",
+      "objectKey": "0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4"
+     }
+    }
+   },
+   "color": "#ffe03a"
+  },
+  {
+   "id": 4040,
+   "type": "KSamplerSelect",
+   "pos": [
+    700,
+    1400
+   ],
+   "size": [
+    340,
+    60
+   ],
+   "flags": {
+    "collapsed": false,
+    "disabled": false
+   },
+   "order": 17,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "KSamplerSelect",
+    "cnr_id": "comfy-core",
+    "ver": "0.30.1",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    },
+    "widget_ue_connectable": {}
+   },
+   "inputs": [
+    {
+     "label": "sampler_name",
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "SAMPLER",
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      30
+     ]
+    }
+   ],
+   "title": "A · Sampler (тільки euler!)",
+   "widgets_values": [
+    "euler"
+   ],
+   "widgets_values_named": {
+    "sampler_name": "euler"
+   },
+   "color": "#00e5ff"
+  }
+ ],
+ "links": [
+  [
+   14,
+   1487,
+   0,
+   3024,
+   0,
+   "CONDITIONING"
+  ],
+  [
+   15,
+   1262,
+   0,
+   1125,
+   0,
+   "MODEL"
+  ],
+  [
+   16,
+   1125,
+   0,
+   3017,
+   0,
+   "MODEL"
+  ],
+  [
+   17,
+   3017,
+   0,
+   3022,
+   0,
+   "MODEL"
+  ],
+  [
+   18,
+   3022,
+   0,
+   1774,
+   0,
+   "MODEL"
+  ],
+  [
+   20,
+   1774,
+   0,
+   3020,
+   0,
+   "MODEL"
+  ],
+  [
+   23,
+   1775,
+   0,
+   1132,
+   0,
+   "MODEL"
+  ],
+  [
+   24,
+   3029,
+   1,
+   1132,
+   2,
+   "INT"
+  ],
+  [
+   25,
+   1775,
+   0,
+   3026,
+   0,
+   "MODEL"
+  ],
+  [
+   26,
+   1487,
+   0,
+   3026,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   27,
+   3024,
+   0,
+   3026,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   28,
+   119,
+   0,
+   3026,
+   3,
+   "VAE"
+  ],
+  [
+   29,
+   1487,
+   1,
+   3026,
+   4,
+   "LATENT"
+  ],
+  [
+   30,
+   4040,
+   0,
+   3026,
+   5,
+   "SAMPLER"
+  ],
+  [
+   31,
+   1132,
+   0,
+   3026,
+   6,
+   "SIGMAS"
+  ],
+  [
+   32,
+   129,
+   0,
+   3026,
+   7,
+   "INT"
+  ],
+  [
+   33,
+   981,
+   0,
+   3026,
+   9,
+   "INT"
+  ],
+  [
+   34,
+   129,
+   0,
+   4010,
+   0,
+   "INT"
+  ],
+  [
+   35,
+   1775,
+   0,
+   4011,
+   0,
+   "MODEL"
+  ],
+  [
+   36,
+   1487,
+   0,
+   4011,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   37,
+   1775,
+   0,
+   4012,
+   0,
+   "MODEL"
+  ],
+  [
+   38,
+   4004,
+   0,
+   4012,
+   2,
+   "INT"
+  ],
+  [
+   39,
+   4010,
+   0,
+   4013,
+   0,
+   "NOISE"
+  ],
+  [
+   40,
+   4011,
+   0,
+   4013,
+   1,
+   "GUIDER"
+  ],
+  [
+   41,
+   977,
+   0,
+   4013,
+   2,
+   "SAMPLER"
+  ],
+  [
+   42,
+   4012,
+   0,
+   4013,
+   3,
+   "SIGMAS"
+  ],
+  [
+   43,
+   1487,
+   1,
+   4013,
+   4,
+   "LATENT"
+  ],
+  [
+   44,
+   129,
+   0,
+   4020,
+   0,
+   "INT"
+  ],
+  [
+   45,
+   3020,
+   0,
+   4021,
+   0,
+   "MODEL"
+  ],
+  [
+   46,
+   1487,
+   0,
+   4021,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   47,
+   3020,
+   0,
+   4022,
+   0,
+   "MODEL"
+  ],
+  [
+   48,
+   4004,
+   0,
+   4022,
+   2,
+   "INT"
+  ],
+  [
+   49,
+   4020,
+   0,
+   4023,
+   0,
+   "NOISE"
+  ],
+  [
+   50,
+   4021,
+   0,
+   4023,
+   1,
+   "GUIDER"
+  ],
+  [
+   51,
+   977,
+   0,
+   4023,
+   2,
+   "SAMPLER"
+  ],
+  [
+   52,
+   4022,
+   0,
+   4023,
+   3,
+   "SIGMAS"
+  ],
+  [
+   53,
+   1487,
+   1,
+   4023,
+   4,
+   "LATENT"
+  ],
+  [
+   54,
+   4003,
+   2,
+   4030,
+   0,
+   "BOOLEAN"
+  ],
+  [
+   55,
+   4023,
+   0,
+   4030,
+   1,
+   "LATENT"
+  ],
+  [
+   56,
+   4013,
+   0,
+   4030,
+   2,
+   "LATENT"
+  ],
+  [
+   57,
+   4002,
+   2,
+   4031,
+   0,
+   "BOOLEAN"
+  ],
+  [
+   58,
+   4030,
+   0,
+   4031,
+   1,
+   "*"
+  ],
+  [
+   59,
+   3026,
+   0,
+   4031,
+   2,
+   "LATENT"
+  ],
+  [
+   60,
+   4031,
+   0,
+   948,
+   0,
+   "LATENT"
+  ],
+  [
+   61,
+   119,
+   0,
+   948,
+   1,
+   "VAE"
+  ],
+  [
+   62,
+   4031,
+   0,
+   980,
+   0,
+   "LATENT"
+  ],
+  [
+   63,
+   120,
+   0,
+   980,
+   1,
+   "VAE"
+  ],
+  [
+   64,
+   948,
+   0,
+   1332,
+   0,
+   "IMAGE"
+  ],
+  [
+   65,
+   980,
+   0,
+   1332,
+   7,
+   "AUDIO"
+  ],
+  [
+   3,
+   132,
+   0,
+   131,
+   2,
+   "FLOAT"
+  ],
+  [
+   19,
+   1774,
+   0,
+   1775,
+   0,
+   "MODEL"
+  ],
+  [
+   4,
+   128,
+   0,
+   1487,
+   0,
+   "CLIP"
+  ],
+  [
+   5,
+   138,
+   0,
+   1487,
+   1,
+   "STRING"
+  ],
+  [
+   6,
+   2003,
+   0,
+   1487,
+   2,
+   "INT"
+  ],
+  [
+   7,
+   2003,
+   1,
+   1487,
+   3,
+   "INT"
+  ],
+  [
+   8,
+   131,
+   1,
+   1487,
+   4,
+   "INT"
+  ],
+  [
+   9,
+   119,
+   0,
+   1487,
+   6,
+   "VAE"
+  ],
+  [
+   10,
+   120,
+   0,
+   1487,
+   7,
+   "VAE"
+  ],
+  [
+   11,
+   137,
+   0,
+   1487,
+   9,
+   "IMAGE"
+  ],
+  [
+   12,
+   723,
+   0,
+   1487,
+   10,
+   "IMAGE"
+  ],
+  [
+   13,
+   727,
+   0,
+   1487,
+   11,
+   "IMAGE"
+  ],
+  [
+   1,
+   4001,
+   0,
+   4002,
+   2,
+   "INT"
+  ],
+  [
+   2,
+   4001,
+   0,
+   4003,
+   2,
+   "INT"
+  ],
+  [
+   21,
+   981,
+   0,
+   3029,
+   2,
+   "INT"
+  ],
+  [
+   22,
+   3028,
+   0,
+   3029,
+   3,
+   "INT"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "01 // ПРОМПТ ТА КЕРУВАННЯ A/B/C",
+   "bounding": [
+    40,
+    40,
+    620,
+    990
+   ],
+   "color": "#ff2bd6",
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "02 // РЕФЕРЕНСИ (Picture 3 = Mute)",
+   "bounding": [
+    680,
+    40,
+    890,
+    460
+   ],
+   "color": "#3d8bff",
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "03 // МОДЕЛІ ТА ATTENTION-ВИЛКА",
+   "bounding": [
+    1590,
+    40,
+    600,
+    1260
+   ],
+   "color": "#9d6bff",
+   "flags": {}
+  },
+  {
+   "id": 4,
+   "title": "04 // РЕЖИМ А: SELFLIFT (1)",
+   "bounding": [
+    680,
+    1020,
+    890,
+    520
+   ],
+   "color": "#00e5ff",
+   "flags": {}
+  },
+  {
+   "id": 5,
+   "title": "05 // РЕЖИМ Б (2) І С (3)",
+   "bounding": [
+    680,
+    1540,
+    890,
+    420
+   ],
+   "color": "#ffa31a",
+   "flags": {}
+  },
+  {
+   "id": 6,
+   "title": "06 // LAZY A/B/C SWITCH + ДЕКОД",
+   "bounding": [
+    1590,
+    1340,
+    600,
+    340
+   ],
+   "color": "#ff2bd6",
+   "flags": {}
+  },
+  {
+   "id": 7,
+   "title": "07 // РЕЗУЛЬТАТ",
+   "bounding": [
+    2210,
+    40,
+    560,
+    1000
+   ],
+   "color": "#ffe03a",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "VHS_KeepIntermediate": true,
+  "links_added_by_ue": [],
+  "VHS_MetadataImage": true,
+  "ue_links": [],
+  "0246.VERSION": [
+   0,
+   0,
+   4
+  ],
+  "VHS_latentpreviewrate": 0,
+  "VHS_latentpreview": false,
+  "frontendVersion": "1.62.3",
+  "node_versions": {
+   "comfy-core": "0.30.1",
+   "comfyui-kjnodes": "1.0.8"
+  },
+  "ds": {
+   "scale": 0.45,
+   "offset": [
+    -1605.5555555555557,
+    8.388888888888857
+   ]
+  }
+ },
+ "version": 0.4
+}
