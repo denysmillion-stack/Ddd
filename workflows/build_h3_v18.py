@@ -1,4 +1,4 @@
-"""Збирає MiniMaxH3_V18.json (3 режими) з нуля. Запуск: python3 build_h3_v18.py"""
+"""Збирає MiniMaxH3_V18_1.json (3 режими) з нуля. Запуск: python3 build_h3_v18.py"""
 import json, pathlib
 
 HERE = pathlib.Path(__file__).parent
@@ -91,19 +91,22 @@ node(120, "VAELoader", "Audio VAE (fp32)", (X, 470), (560, 60), VIOLET, [("vae_n
      ["minimax_h3_audio_vae_fp32.safetensors"])
 node(1125, "ModelAttentionBackend", "Attention Backend", (X, 570), (560, 60), VIOLET,
      [("model", "MODEL"), ("attention", "COMBO", "w")], [("model", "MODEL")], ["comfy kitchen attention"])
-node(3017, "LoraLoaderModelOnly", "LoRA (вимкнено · Ctrl+B)", (X, 670), (560, 90), VIOLET,
+node(3017, "LoraLoaderModelOnly", "LoRA 1 · кіно (вимкнено · Ctrl+B)", (X, 670), (560, 90), VIOLET,
      [("model", "MODEL"), ("lora_name", "COMBO", "w"), ("strength_model", "FLOAT", "w")], [("MODEL", "MODEL")],
      ["H3电影感V2.safetensors", 0.5], 4)
-node(1774, "MiniMaxH3SigmaShift", "SigmaShift (12 / 3)", (X, 800), (560, 85), VIOLET,
+node(3022, "LoraLoaderModelOnly", "LoRA 2 · текстура шкіри (0.7)", (X, 800), (560, 90), VIOLET,
+     [("model", "MODEL"), ("lora_name", "COMBO", "w"), ("strength_model", "FLOAT", "w")], [("MODEL", "MODEL")],
+     ["pussy4nus-000035.safetensors", 0.7])
+node(1774, "MiniMaxH3SigmaShift", "SigmaShift (12 / 3)", (X, 930), (560, 85), VIOLET,
      [("model", "MODEL"), ("shift_video", "FLOAT", "w"), ("shift_audio", "FLOAT", "w")], [("MODEL", "MODEL")], [12, 3])
-node(1775, "BlockSparseAttention", "sol-attn для режимів 1 і 2 (фінальні 3 кроки повні)", (X, 925), (560, 260), PINK,
+node(1775, "BlockSparseAttention", "sol-attn для режимів 1 і 2 (фінальні 3 кроки повні)", (X, 1055), (560, 260), PINK,
      [("model", "MODEL"), ("selection", "COMFY_DYNAMICCOMBO_V3", "w"), ("start_percent", "FLOAT", "w"),
       ("end_percent", "FLOAT", "w"), ("dense_blocks", "STRING", "w"), ("min_tokens", "INT", "w"),
       ("extra_tokens", "INT", "w"), ("sink_conditioning", "COMBO", "w"), ("verbose", "BOOLEAN", "w")],
      [("model", "MODEL")], ["sol-attn", 1.0, 0.1, 0.6, "0-2, 47-49", 12288, 256, "exact_kv_and_rows", False])
-node(4050, "LatentUpscaleModelLoader", "Апскейлер латента (тільки режим 1)", (X, 1225), (560, 60), PINK,
+node(4050, "LatentUpscaleModelLoader", "Апскейлер латента (тільки режим 1)", (X, 1355), (560, 60), PINK,
      [("model_name", "COMBO", "w")], [("LATENT_UPSCALE_MODEL", "LATENT_UPSCALE_MODEL")], ["h3_upscaler_lms_v0.1_fp32.safetensors"])
-for a, b in ((1262, 1125), (1125, 3017), (3017, 1774), (1774, 1775)):
+for a, b in ((1262, 1125), (1125, 3017), (3017, 3022), (3022, 1774), (1774, 1775)):
     link(a, 0, b, "model")
 
 node(1487, "MiniMaxH3ReferenceToVideo", "H3 · промпт + фото", (60, 1300), (580, 420), ORANGE,
@@ -187,17 +190,17 @@ def switch(nid, title, pos, cond, on_false, on_true):
     link(cond, 2, nid, "switch"); link(*on_false, nid, "on_false"); link(*on_true, nid, "on_true")
 
 
-switch(4030, "2 (true) / 3 (false)", (1610, 1390), 4003, (4023, 0), (4013, 0))
-switch(4031, "1 (true) / 2|3 (false)", (1910, 1390), 4002, (4030, 0), (4060, 0))
-node(948, "VAEDecode", "Декод відео", (1610, 1550), (260, 60), CYAN, [("samples", "LATENT"), ("vae", "VAE")], [("IMAGE", "IMAGE")])
-node(980, "VAEDecodeAudio", "Декод звуку", (1910, 1550), (260, 60), CYAN, [("samples", "LATENT"), ("vae", "VAE")], [("AUDIO", "AUDIO")])
+switch(4030, "2 (true) / 3 (false)", (1610, 1520), 4003, (4023, 0), (4013, 0))
+switch(4031, "1 (true) / 2|3 (false)", (1910, 1520), 4002, (4030, 0), (4060, 0))
+node(948, "VAEDecode", "Декод відео", (1610, 1680), (260, 60), CYAN, [("samples", "LATENT"), ("vae", "VAE")], [("IMAGE", "IMAGE")])
+node(980, "VAEDecodeAudio", "Декод звуку", (1910, 1680), (260, 60), CYAN, [("samples", "LATENT"), ("vae", "VAE")], [("AUDIO", "AUDIO")])
 link(4031, 0, 948, "samples"); link(119, 0, 948, "vae"); link(4031, 0, 980, "samples"); link(120, 0, 980, "vae")
 node(1332, "VHS_VideoCombine", "ФІНАЛЬНЕ ВІДЕО", (2240, 90), (520, 1200), "#ffe03a",
      [("images", "IMAGE"), ("audio", "AUDIO", "o"), ("meta_batch", "VHS_BatchManager", "o"), ("vae", "VAE", "o"),
       ("frame_rate", "FLOAT", "w"), ("loop_count", "INT", "w"), ("filename_prefix", "STRING", "w"), ("format", "COMBO", "w"),
       ("pingpong", "BOOLEAN", "w"), ("save_output", "BOOLEAN", "w")],
      [("Filenames", "VHS_FILENAMES")],
-     {"frame_rate": 24, "loop_count": 0, "filename_prefix": "H3_V18", "format": "video/h264-mp4", "pix_fmt": "yuv420p",
+     {"frame_rate": 24, "loop_count": 0, "filename_prefix": "H3_V18_1", "format": "video/h264-mp4", "pix_fmt": "yuv420p",
       "crf": 17, "save_metadata": False, "trim_to_audio": False, "pingpong": False, "save_output": True}, cnr=None)
 link(948, 0, 1332, "images"); link(980, 0, 1332, "audio")
 
@@ -214,6 +217,7 @@ NOTE = """### V18 · три режими, поле «РЕЖИМ»
 
 ### Якщо
 - Лице ще пливе в режимі 2: end_percent 0.6 -> 0.4.
+- Шкіра блищить або пластикова: LoRA 2 має бути ввімкнена, 0.7 -> 0.8.
 - Рух ще змазаний: режим 3, кроки 12.
 - Режим 1 міняє лице: малих кроків 3, повних 5."""
 node(3027, "MarkdownNote", "V18 · як користуватись", (700, 510), (850, 420), "#a1ff2b", widgets=[NOTE])
@@ -228,12 +232,12 @@ while len(done) < len(nodes):
     done |= {n["id"] for n in ready}
 
 groups = [("01 // КЕРУВАННЯ", (40, 40, 620, 1190), PINK), ("02 // РЕФЕРЕНСИ", (680, 40, 890, 450), BLUE),
-          ("03 // МОДЕЛІ", (1590, 40, 600, 1265), VIOLET), ("04 // КОНДИЦІЯ + СПІЛЬНЕ", (40, 1250, 620, 690), ORANGE),
+          ("03 // МОДЕЛІ", (1590, 40, 600, 1395), VIOLET), ("04 // КОНДИЦІЯ + СПІЛЬНЕ", (40, 1250, 620, 690), ORANGE),
           ("05 // РЕЖИМ 1: ШВИДКИЙ", (680, 950, 890, 720), PINK), ("06 // РЕЖИМИ 2 І 3", (680, 1680, 890, 360), CYAN),
-          ("07 // ВИБІР + ДЕКОД", (1590, 1340, 600, 290), PINK), ("08 // РЕЗУЛЬТАТ", (2220, 40, 560, 1265), "#ffe03a")]
+          ("07 // ВИБІР + ДЕКОД", (1590, 1470, 600, 290), PINK), ("08 // РЕЗУЛЬТАТ", (2220, 40, 560, 1265), "#ffe03a")]
 wf = {"id": "0b9f6c3e-5d0b-4d0e-9a4f-18a0c0de0018", "revision": 0, "last_node_id": max(nodes), "last_link_id": len(links),
       "nodes": list(nodes.values()), "links": links,
       "groups": [{"id": i + 1, "title": t, "bounding": list(b), "color": c, "flags": {}} for i, (t, b, c) in enumerate(groups)],
       "config": {}, "extra": {"ds": {"scale": 0.45, "offset": [0, 0]}}, "version": 0.4}
-(HERE / "MiniMaxH3_V18.json").write_text(json.dumps(wf, ensure_ascii=False, indent=1), encoding="utf-8")
+(HERE / "MiniMaxH3_V18_1.json").write_text(json.dumps(wf, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(nodes), "nodes", len(links), "links")

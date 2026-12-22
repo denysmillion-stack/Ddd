@@ -2,7 +2,7 @@
  "id": "0b9f6c3e-5d0b-4d0e-9a4f-18a0c0de0018",
  "revision": 0,
  "last_node_id": 4060,
- "last_link_id": 77,
+ "last_link_id": 78,
  "nodes": [
   {
    "id": 4001,
@@ -39,8 +39,8 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      19,
-      49
+      20,
+      50
      ]
     }
    ],
@@ -86,7 +86,7 @@
      "name": "STRING",
      "type": "STRING",
      "links": [
-      9
+      10
      ]
     }
    ],
@@ -131,8 +131,8 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      16,
-      42
+      17,
+      43
      ]
     }
    ],
@@ -178,8 +178,8 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      20,
-      29
+      21,
+      30
      ]
     }
    ],
@@ -225,7 +225,7 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      21
+      22
      ]
     }
    ],
@@ -271,7 +271,7 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      51
+      52
      ]
     }
    ],
@@ -317,7 +317,7 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      60
+      61
      ]
     }
    ],
@@ -408,8 +408,8 @@
      "name": "FLOAT",
      "type": "FLOAT",
      "links": [
-      25,
-      27
+      26,
+      28
      ]
     }
    ],
@@ -472,9 +472,9 @@
      "name": "width",
      "type": "INT",
      "links": [
-      10,
-      24,
-      40
+      11,
+      25,
+      41
      ]
     },
     {
@@ -482,9 +482,9 @@
      "name": "height",
      "type": "INT",
      "links": [
-      11,
-      26,
-      41
+      12,
+      27,
+      42
      ]
     }
    ],
@@ -557,8 +557,8 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      12,
-      32
+      13,
+      33
      ]
     },
     {
@@ -618,7 +618,7 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      13
+      14
      ]
     },
     {
@@ -679,7 +679,7 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      14
+      15
      ]
     },
     {
@@ -740,7 +740,7 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      15
+      16
      ]
     },
     {
@@ -866,7 +866,7 @@
      "name": "CLIP",
      "type": "CLIP",
      "links": [
-      6
+      7
      ]
     }
    ],
@@ -913,8 +913,8 @@
      "name": "VAE",
      "type": "VAE",
      "links": [
-      7,
-      73
+      8,
+      74
      ]
     }
    ],
@@ -959,8 +959,8 @@
      "name": "VAE",
      "type": "VAE",
      "links": [
-      8,
-      75
+      9,
+      76
      ]
     }
    ],
@@ -1075,7 +1075,7 @@
      ]
     }
    ],
-   "title": "LoRA (вимкнено · Ctrl+B)",
+   "title": "LoRA 1 · кіно (вимкнено · Ctrl+B)",
    "color": "#9d6bff",
    "widgets_values": [
     "H3电影感V2.safetensors",
@@ -1083,18 +1083,79 @@
    ]
   },
   {
-   "id": 1774,
-   "type": "MiniMaxH3SigmaShift",
+   "id": 3022,
+   "type": "LoraLoaderModelOnly",
    "pos": [
     1610,
     800
    ],
    "size": [
     560,
-    85
+    90
    ],
    "flags": {},
    "order": 33,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "cnr_id": "comfy-core"
+   },
+   "inputs": [
+    {
+     "label": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 4
+    },
+    {
+     "label": "lora_name",
+     "name": "lora_name",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "lora_name"
+     }
+    },
+    {
+     "label": "strength_model",
+     "name": "strength_model",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "strength_model"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      5
+     ]
+    }
+   ],
+   "title": "LoRA 2 · текстура шкіри (0.7)",
+   "color": "#9d6bff",
+   "widgets_values": [
+    "pussy4nus-000035.safetensors",
+    0.7
+   ]
+  },
+  {
+   "id": 1774,
+   "type": "MiniMaxH3SigmaShift",
+   "pos": [
+    1610,
+    930
+   ],
+   "size": [
+    560,
+    85
+   ],
+   "flags": {},
+   "order": 34,
    "mode": 0,
    "properties": {
     "Node name for S&R": "MiniMaxH3SigmaShift",
@@ -1105,7 +1166,7 @@
      "label": "model",
      "name": "model",
      "type": "MODEL",
-     "link": 4
+     "link": 5
     },
     {
      "label": "shift_video",
@@ -1132,9 +1193,9 @@
      "name": "MODEL",
      "type": "MODEL",
      "links": [
-      5,
-      57,
-      59
+      6,
+      58,
+      60
      ]
     }
    ],
@@ -1150,14 +1211,14 @@
    "type": "BlockSparseAttention",
    "pos": [
     1610,
-    925
+    1055
    ],
    "size": [
     560,
     260
    ],
    "flags": {},
-   "order": 34,
+   "order": 35,
    "mode": 0,
    "properties": {
     "Node name for S&R": "BlockSparseAttention",
@@ -1168,7 +1229,7 @@
      "label": "model",
      "name": "model",
      "type": "MODEL",
-     "link": 5
+     "link": 6
     },
     {
      "label": "selection",
@@ -1249,9 +1310,9 @@
      "name": "model",
      "type": "MODEL",
      "links": [
-      17,
-      22,
-      50
+      18,
+      23,
+      51
      ]
     }
    ],
@@ -1274,7 +1335,7 @@
    "type": "LatentUpscaleModelLoader",
    "pos": [
     1610,
-    1225
+    1355
    ],
    "size": [
     560,
@@ -1304,7 +1365,7 @@
      "name": "LATENT_UPSCALE_MODEL",
      "type": "LATENT_UPSCALE_MODEL",
      "links": [
-      38
+      39
      ]
     }
    ],
@@ -1337,27 +1398,27 @@
      "label": "clip",
      "name": "clip",
      "type": "CLIP",
-     "link": 6
+     "link": 7
     },
     {
      "label": "vae",
      "name": "vae",
      "type": "VAE",
-     "link": 7,
+     "link": 8,
      "shape": 7
     },
     {
      "label": "audio_vae",
      "name": "audio_vae",
      "type": "VAE",
-     "link": 8,
+     "link": 9,
      "shape": 7
     },
     {
      "label": "prompt",
      "name": "prompt",
      "type": "STRING",
-     "link": 9,
+     "link": 10,
      "widget": {
       "name": "prompt"
      }
@@ -1366,7 +1427,7 @@
      "label": "width",
      "name": "width",
      "type": "INT",
-     "link": 10,
+     "link": 11,
      "widget": {
       "name": "width"
      }
@@ -1375,7 +1436,7 @@
      "label": "height",
      "name": "height",
      "type": "INT",
-     "link": 11,
+     "link": 12,
      "widget": {
       "name": "height"
      }
@@ -1384,7 +1445,7 @@
      "label": "length",
      "name": "length",
      "type": "INT",
-     "link": 12,
+     "link": 13,
      "widget": {
       "name": "length"
      }
@@ -1408,21 +1469,21 @@
      "label": "ref_images.ref_image_0",
      "name": "ref_images.ref_image_0",
      "type": "IMAGE",
-     "link": 13,
+     "link": 14,
      "shape": 7
     },
     {
      "label": "ref_images.ref_image_1",
      "name": "ref_images.ref_image_1",
      "type": "IMAGE",
-     "link": 14,
+     "link": 15,
      "shape": 7
     },
     {
      "label": "ref_images.ref_image_2",
      "name": "ref_images.ref_image_2",
      "type": "IMAGE",
-     "link": 15,
+     "link": 16,
      "shape": 7
     },
     {
@@ -1478,8 +1539,8 @@
      "name": "positive",
      "type": "CONDITIONING",
      "links": [
-      18,
-      58
+      19,
+      59
      ]
     },
     {
@@ -1487,8 +1548,8 @@
      "name": "LATENT",
      "type": "LATENT",
      "links": [
-      56,
-      65
+      57,
+      66
      ]
     }
    ],
@@ -1537,10 +1598,10 @@
      "name": "SAMPLER",
      "type": "SAMPLER",
      "links": [
-      35,
-      46,
-      54,
-      63
+      36,
+      47,
+      55,
+      64
      ]
     }
    ],
@@ -1573,7 +1634,7 @@
      "label": "noise_seed",
      "name": "noise_seed",
      "type": "INT",
-     "link": 16,
+     "link": 17,
      "widget": {
       "name": "noise_seed"
      }
@@ -1585,9 +1646,9 @@
      "name": "NOISE",
      "type": "NOISE",
      "links": [
-      33,
-      52,
-      61
+      34,
+      53,
+      62
      ]
     }
    ],
@@ -1610,7 +1671,7 @@
     60
    ],
    "flags": {},
-   "order": 37,
+   "order": 38,
    "mode": 0,
    "properties": {
     "Node name for S&R": "BasicGuider",
@@ -1621,13 +1682,13 @@
      "label": "model",
      "name": "model",
      "type": "MODEL",
-     "link": 17
+     "link": 18
     },
     {
      "label": "conditioning",
      "name": "conditioning",
      "type": "CONDITIONING",
-     "link": 18
+     "link": 19
     }
    ],
    "outputs": [
@@ -1636,9 +1697,9 @@
      "name": "GUIDER",
      "type": "GUIDER",
      "links": [
-      34,
-      45,
-      53
+      35,
+      46,
+      54
      ]
     }
    ],
@@ -1683,7 +1744,7 @@
      "label": "values.a",
      "name": "values.a",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 19,
+     "link": 20,
      "shape": 7
     },
     {
@@ -1712,7 +1773,7 @@
      "name": "BOOL",
      "type": "BOOLEAN",
      "links": [
-      69
+      70
      ]
     }
    ],
@@ -1760,14 +1821,14 @@
      "label": "values.a",
      "name": "values.a",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 20,
+     "link": 21,
      "shape": 7
     },
     {
      "label": "values.b",
      "name": "values.b",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 21,
+     "link": 22,
      "shape": 7
     }
    ],
@@ -1783,7 +1844,7 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      23
+      24
      ]
     },
     {
@@ -1811,7 +1872,7 @@
     115
    ],
    "flags": {},
-   "order": 38,
+   "order": 39,
    "mode": 0,
    "properties": {
     "Node name for S&R": "BasicScheduler",
@@ -1822,7 +1883,7 @@
      "label": "model",
      "name": "model",
      "type": "MODEL",
-     "link": 22
+     "link": 23
     },
     {
      "label": "scheduler",
@@ -1837,7 +1898,7 @@
      "label": "steps",
      "name": "steps",
      "type": "INT",
-     "link": 23,
+     "link": 24,
      "widget": {
       "name": "steps"
      }
@@ -1858,7 +1919,7 @@
      "name": "SIGMAS",
      "type": "SIGMAS",
      "links": [
-      28
+      29
      ]
     }
    ],
@@ -1908,14 +1969,14 @@
      "label": "values.a",
      "name": "values.a",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 24,
+     "link": 25,
      "shape": 7
     },
     {
      "label": "values.b",
      "name": "values.b",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 25,
+     "link": 26,
      "shape": 7
     }
    ],
@@ -1931,7 +1992,7 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      30
+      31
      ]
     },
     {
@@ -1985,14 +2046,14 @@
      "label": "values.a",
      "name": "values.a",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 26,
+     "link": 27,
      "shape": 7
     },
     {
      "label": "values.b",
      "name": "values.b",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 27,
+     "link": 28,
      "shape": 7
     }
    ],
@@ -2008,7 +2069,7 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      31
+      32
      ]
     },
     {
@@ -2036,7 +2097,7 @@
     80
    ],
    "flags": {},
-   "order": 41,
+   "order": 42,
    "mode": 0,
    "properties": {
     "Node name for S&R": "SplitSigmas",
@@ -2047,13 +2108,13 @@
      "label": "sigmas",
      "name": "sigmas",
      "type": "SIGMAS",
-     "link": 28
+     "link": 29
     },
     {
      "label": "step",
      "name": "step",
      "type": "INT",
-     "link": 29,
+     "link": 30,
      "widget": {
       "name": "step"
      }
@@ -2065,7 +2126,7 @@
      "name": "high_sigmas",
      "type": "SIGMAS",
      "links": [
-      36
+      37
      ]
     },
     {
@@ -2073,7 +2134,7 @@
      "name": "low_sigmas",
      "type": "SIGMAS",
      "links": [
-      47
+      48
      ]
     }
    ],
@@ -2106,7 +2167,7 @@
      "label": "width",
      "name": "width",
      "type": "INT",
-     "link": 30,
+     "link": 31,
      "widget": {
       "name": "width"
      }
@@ -2115,7 +2176,7 @@
      "label": "height",
      "name": "height",
      "type": "INT",
-     "link": 31,
+     "link": 32,
      "widget": {
       "name": "height"
      }
@@ -2124,7 +2185,7 @@
      "label": "length",
      "name": "length",
      "type": "INT",
-     "link": 32,
+     "link": 33,
      "widget": {
       "name": "length"
      }
@@ -2136,7 +2197,7 @@
      "name": "LATENT",
      "type": "LATENT",
      "links": [
-      37
+      38
      ]
     }
    ],
@@ -2160,7 +2221,7 @@
     130
    ],
    "flags": {},
-   "order": 43,
+   "order": 44,
    "mode": 0,
    "properties": {
     "Node name for S&R": "SamplerCustomAdvanced",
@@ -2171,31 +2232,31 @@
      "label": "noise",
      "name": "noise",
      "type": "NOISE",
-     "link": 33
+     "link": 34
     },
     {
      "label": "guider",
      "name": "guider",
      "type": "GUIDER",
-     "link": 34
+     "link": 35
     },
     {
      "label": "sampler",
      "name": "sampler",
      "type": "SAMPLER",
-     "link": 35
+     "link": 36
     },
     {
      "label": "sigmas",
      "name": "sigmas",
      "type": "SIGMAS",
-     "link": 36
+     "link": 37
     },
     {
      "label": "latent_image",
      "name": "latent_image",
      "type": "LATENT",
-     "link": 37
+     "link": 38
     }
    ],
    "outputs": [
@@ -2210,7 +2271,7 @@
      "name": "denoised_output",
      "type": "LATENT",
      "links": [
-      39
+      40
      ]
     }
    ],
@@ -2229,7 +2290,7 @@
     100
    ],
    "flags": {},
-   "order": 45,
+   "order": 46,
    "mode": 0,
    "properties": {
     "Node name for S&R": "MiniMaxH3LatentUpscaleWithModel",
@@ -2240,19 +2301,19 @@
      "label": "model",
      "name": "model",
      "type": "LATENT_UPSCALE_MODEL",
-     "link": 38
+     "link": 39
     },
     {
      "label": "samples",
      "name": "samples",
      "type": "LATENT",
-     "link": 39
+     "link": 40
     },
     {
      "label": "width",
      "name": "width",
      "type": "INT",
-     "link": 40,
+     "link": 41,
      "widget": {
       "name": "width"
      }
@@ -2261,7 +2322,7 @@
      "label": "height",
      "name": "height",
      "type": "INT",
-     "link": 41,
+     "link": 42,
      "widget": {
       "name": "height"
      }
@@ -2273,7 +2334,7 @@
      "name": "LATENT",
      "type": "LATENT",
      "links": [
-      48
+      49
      ]
     }
    ],
@@ -2322,7 +2383,7 @@
      "label": "values.a",
      "name": "values.a",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 42,
+     "link": 43,
      "shape": 7
     },
     {
@@ -2345,7 +2406,7 @@
      "name": "INT",
      "type": "INT",
      "links": [
-      43
+      44
      ]
     },
     {
@@ -2384,7 +2445,7 @@
      "label": "noise_seed",
      "name": "noise_seed",
      "type": "INT",
-     "link": 43,
+     "link": 44,
      "widget": {
       "name": "noise_seed"
      }
@@ -2396,7 +2457,7 @@
      "name": "NOISE",
      "type": "NOISE",
      "links": [
-      44
+      45
      ]
     }
    ],
@@ -2419,7 +2480,7 @@
     130
    ],
    "flags": {},
-   "order": 46,
+   "order": 47,
    "mode": 0,
    "properties": {
     "Node name for S&R": "SamplerCustomAdvanced",
@@ -2430,31 +2491,31 @@
      "label": "noise",
      "name": "noise",
      "type": "NOISE",
-     "link": 44
+     "link": 45
     },
     {
      "label": "guider",
      "name": "guider",
      "type": "GUIDER",
-     "link": 45
+     "link": 46
     },
     {
      "label": "sampler",
      "name": "sampler",
      "type": "SAMPLER",
-     "link": 46
+     "link": 47
     },
     {
      "label": "sigmas",
      "name": "sigmas",
      "type": "SIGMAS",
-     "link": 47
+     "link": 48
     },
     {
      "label": "latent_image",
      "name": "latent_image",
      "type": "LATENT",
-     "link": 48
+     "link": 49
     }
    ],
    "outputs": [
@@ -2463,7 +2524,7 @@
      "name": "output",
      "type": "LATENT",
      "links": [
-      71
+      72
      ]
     },
     {
@@ -2514,7 +2575,7 @@
      "label": "values.a",
      "name": "values.a",
      "type": "FLOAT,INT,BOOLEAN",
-     "link": 49,
+     "link": 50,
      "shape": 7
     },
     {
@@ -2543,7 +2604,7 @@
      "name": "BOOL",
      "type": "BOOLEAN",
      "links": [
-      66
+      67
      ]
     }
    ],
@@ -2565,7 +2626,7 @@
     115
    ],
    "flags": {},
-   "order": 39,
+   "order": 40,
    "mode": 0,
    "properties": {
     "Node name for S&R": "BasicScheduler",
@@ -2576,7 +2637,7 @@
      "label": "model",
      "name": "model",
      "type": "MODEL",
-     "link": 50
+     "link": 51
     },
     {
      "label": "scheduler",
@@ -2591,7 +2652,7 @@
      "label": "steps",
      "name": "steps",
      "type": "INT",
-     "link": 51,
+     "link": 52,
      "widget": {
       "name": "steps"
      }
@@ -2612,7 +2673,7 @@
      "name": "SIGMAS",
      "type": "SIGMAS",
      "links": [
-      55
+      56
      ]
     }
    ],
@@ -2636,7 +2697,7 @@
     130
    ],
    "flags": {},
-   "order": 42,
+   "order": 43,
    "mode": 0,
    "properties": {
     "Node name for S&R": "SamplerCustomAdvanced",
@@ -2647,31 +2708,31 @@
      "label": "noise",
      "name": "noise",
      "type": "NOISE",
-     "link": 52
+     "link": 53
     },
     {
      "label": "guider",
      "name": "guider",
      "type": "GUIDER",
-     "link": 53
+     "link": 54
     },
     {
      "label": "sampler",
      "name": "sampler",
      "type": "SAMPLER",
-     "link": 54
+     "link": 55
     },
     {
      "label": "sigmas",
      "name": "sigmas",
      "type": "SIGMAS",
-     "link": 55
+     "link": 56
     },
     {
      "label": "latent_image",
      "name": "latent_image",
      "type": "LATENT",
-     "link": 56
+     "link": 57
     }
    ],
    "outputs": [
@@ -2680,7 +2741,7 @@
      "name": "output",
      "type": "LATENT",
      "links": [
-      68
+      69
      ]
     },
     {
@@ -2705,7 +2766,7 @@
     60
    ],
    "flags": {},
-   "order": 35,
+   "order": 36,
    "mode": 0,
    "properties": {
     "Node name for S&R": "BasicGuider",
@@ -2716,13 +2777,13 @@
      "label": "model",
      "name": "model",
      "type": "MODEL",
-     "link": 57
+     "link": 58
     },
     {
      "label": "conditioning",
      "name": "conditioning",
      "type": "CONDITIONING",
-     "link": 58
+     "link": 59
     }
    ],
    "outputs": [
@@ -2731,7 +2792,7 @@
      "name": "GUIDER",
      "type": "GUIDER",
      "links": [
-      62
+      63
      ]
     }
    ],
@@ -2750,7 +2811,7 @@
     115
    ],
    "flags": {},
-   "order": 36,
+   "order": 37,
    "mode": 0,
    "properties": {
     "Node name for S&R": "BasicScheduler",
@@ -2761,7 +2822,7 @@
      "label": "model",
      "name": "model",
      "type": "MODEL",
-     "link": 59
+     "link": 60
     },
     {
      "label": "scheduler",
@@ -2776,7 +2837,7 @@
      "label": "steps",
      "name": "steps",
      "type": "INT",
-     "link": 60,
+     "link": 61,
      "widget": {
       "name": "steps"
      }
@@ -2797,7 +2858,7 @@
      "name": "SIGMAS",
      "type": "SIGMAS",
      "links": [
-      64
+      65
      ]
     }
    ],
@@ -2821,7 +2882,7 @@
     130
    ],
    "flags": {},
-   "order": 40,
+   "order": 41,
    "mode": 0,
    "properties": {
     "Node name for S&R": "SamplerCustomAdvanced",
@@ -2832,31 +2893,31 @@
      "label": "noise",
      "name": "noise",
      "type": "NOISE",
-     "link": 61
+     "link": 62
     },
     {
      "label": "guider",
      "name": "guider",
      "type": "GUIDER",
-     "link": 62
+     "link": 63
     },
     {
      "label": "sampler",
      "name": "sampler",
      "type": "SAMPLER",
-     "link": 63
+     "link": 64
     },
     {
      "label": "sigmas",
      "name": "sigmas",
      "type": "SIGMAS",
-     "link": 64
+     "link": 65
     },
     {
      "label": "latent_image",
      "name": "latent_image",
      "type": "LATENT",
-     "link": 65
+     "link": 66
     }
    ],
    "outputs": [
@@ -2865,7 +2926,7 @@
      "name": "output",
      "type": "LATENT",
      "links": [
-      67
+      68
      ]
     },
     {
@@ -2883,14 +2944,14 @@
    "type": "ComfySwitchNode",
    "pos": [
     1610,
-    1390
+    1520
    ],
    "size": [
     260,
     100
    ],
    "flags": {},
-   "order": 44,
+   "order": 45,
    "mode": 0,
    "properties": {
     "Node name for S&R": "ComfySwitchNode",
@@ -2901,7 +2962,7 @@
      "label": "switch",
      "name": "switch",
      "type": "BOOLEAN",
-     "link": 66,
+     "link": 67,
      "widget": {
       "name": "switch"
      }
@@ -2910,14 +2971,14 @@
      "label": "on_false",
      "name": "on_false",
      "type": "LATENT",
-     "link": 67,
+     "link": 68,
      "shape": 7
     },
     {
      "label": "on_true",
      "name": "on_true",
      "type": "LATENT",
-     "link": 68,
+     "link": 69,
      "shape": 7
     }
    ],
@@ -2927,7 +2988,7 @@
      "name": "output",
      "type": "LATENT",
      "links": [
-      70
+      71
      ]
     }
    ],
@@ -2942,14 +3003,14 @@
    "type": "ComfySwitchNode",
    "pos": [
     1910,
-    1390
+    1520
    ],
    "size": [
     260,
     100
    ],
    "flags": {},
-   "order": 47,
+   "order": 48,
    "mode": 0,
    "properties": {
     "Node name for S&R": "ComfySwitchNode",
@@ -2960,7 +3021,7 @@
      "label": "switch",
      "name": "switch",
      "type": "BOOLEAN",
-     "link": 69,
+     "link": 70,
      "widget": {
       "name": "switch"
      }
@@ -2969,14 +3030,14 @@
      "label": "on_false",
      "name": "on_false",
      "type": "LATENT",
-     "link": 70,
+     "link": 71,
      "shape": 7
     },
     {
      "label": "on_true",
      "name": "on_true",
      "type": "LATENT",
-     "link": 71,
+     "link": 72,
      "shape": 7
     }
    ],
@@ -2986,8 +3047,8 @@
      "name": "output",
      "type": "LATENT",
      "links": [
-      72,
-      74
+      73,
+      75
      ]
     }
    ],
@@ -3002,14 +3063,14 @@
    "type": "VAEDecode",
    "pos": [
     1610,
-    1550
+    1680
    ],
    "size": [
     260,
     60
    ],
    "flags": {},
-   "order": 48,
+   "order": 49,
    "mode": 0,
    "properties": {
     "Node name for S&R": "VAEDecode",
@@ -3020,13 +3081,13 @@
      "label": "samples",
      "name": "samples",
      "type": "LATENT",
-     "link": 72
+     "link": 73
     },
     {
      "label": "vae",
      "name": "vae",
      "type": "VAE",
-     "link": 73
+     "link": 74
     }
    ],
    "outputs": [
@@ -3035,7 +3096,7 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      76
+      77
      ]
     }
    ],
@@ -3047,14 +3108,14 @@
    "type": "VAEDecodeAudio",
    "pos": [
     1910,
-    1550
+    1680
    ],
    "size": [
     260,
     60
    ],
    "flags": {},
-   "order": 49,
+   "order": 50,
    "mode": 0,
    "properties": {
     "Node name for S&R": "VAEDecodeAudio",
@@ -3065,13 +3126,13 @@
      "label": "samples",
      "name": "samples",
      "type": "LATENT",
-     "link": 74
+     "link": 75
     },
     {
      "label": "vae",
      "name": "vae",
      "type": "VAE",
-     "link": 75
+     "link": 76
     }
    ],
    "outputs": [
@@ -3080,7 +3141,7 @@
      "name": "AUDIO",
      "type": "AUDIO",
      "links": [
-      77
+      78
      ]
     }
    ],
@@ -3099,7 +3160,7 @@
     1200
    ],
    "flags": {},
-   "order": 50,
+   "order": 51,
    "mode": 0,
    "properties": {
     "Node name for S&R": "VHS_VideoCombine"
@@ -3109,13 +3170,13 @@
      "label": "images",
      "name": "images",
      "type": "IMAGE",
-     "link": 76
+     "link": 77
     },
     {
      "label": "audio",
      "name": "audio",
      "type": "AUDIO",
-     "link": 77,
+     "link": 78,
      "shape": 7
     },
     {
@@ -3200,7 +3261,7 @@
    "widgets_values": {
     "frame_rate": 24,
     "loop_count": 0,
-    "filename_prefix": "H3_V18",
+    "filename_prefix": "H3_V18_1",
     "format": "video/h264-mp4",
     "pix_fmt": "yuv420p",
     "crf": 17,
@@ -3233,7 +3294,7 @@
    "title": "V18 · як користуватись",
    "color": "#a1ff2b",
    "widgets_values": [
-    "### V18 · три режими, поле «РЕЖИМ»\n**1 · ШВИДКИЙ** - 4 кроки в 512x896, апскейл латента, 4 кроки в 768x1344. Для проб і вибору seed.\n**2 · БАЛАНС** - 8 кроків одразу в 768x1344. Основний.\n**3 · МАКС** - 10 кроків, повна увага на кожному. Для фінального рендера.\n\n### Важливо\n- Sampler тільки **lcm**: на euler швидкі рухи розмазуються.\n- Роздільність **0.98**, не 1.2: вище за рідний розмір моделі.\n- Промпт має збігатися з форматом і тривалістю вузлів.\n- Picture 2 = крупне лице, Picture 1 = ракурс. Обидва фото однієї людини, коротка сторона близько 1280 px.\n\n### Якщо\n- Лице ще пливе в режимі 2: end_percent 0.6 -> 0.4.\n- Рух ще змазаний: режим 3, кроки 12.\n- Режим 1 міняє лице: малих кроків 3, повних 5."
+    "### V18 · три режими, поле «РЕЖИМ»\n**1 · ШВИДКИЙ** - 4 кроки в 512x896, апскейл латента, 4 кроки в 768x1344. Для проб і вибору seed.\n**2 · БАЛАНС** - 8 кроків одразу в 768x1344. Основний.\n**3 · МАКС** - 10 кроків, повна увага на кожному. Для фінального рендера.\n\n### Важливо\n- Sampler тільки **lcm**: на euler швидкі рухи розмазуються.\n- Роздільність **0.98**, не 1.2: вище за рідний розмір моделі.\n- Промпт має збігатися з форматом і тривалістю вузлів.\n- Picture 2 = крупне лице, Picture 1 = ракурс. Обидва фото однієї людини, коротка сторона близько 1280 px.\n\n### Якщо\n- Лице ще пливе в режимі 2: end_percent 0.6 -> 0.4.\n- Шкіра блищить або пластикова: LoRA 2 має бути ввімкнена, 0.7 -> 0.8.\n- Рух ще змазаний: режим 3, кроки 12.\n- Режим 1 міняє лице: малих кроків 3, повних 5."
    ]
   }
  ],
@@ -3266,12 +3327,20 @@
    4,
    3017,
    0,
-   1774,
+   3022,
    0,
    "MODEL"
   ],
   [
    5,
+   3022,
+   0,
+   1774,
+   0,
+   "MODEL"
+  ],
+  [
+   6,
    1774,
    0,
    1775,
@@ -3279,7 +3348,7 @@
    "MODEL"
   ],
   [
-   6,
+   7,
    128,
    0,
    1487,
@@ -3287,7 +3356,7 @@
    "CLIP"
   ],
   [
-   7,
+   8,
    119,
    0,
    1487,
@@ -3295,7 +3364,7 @@
    "VAE"
   ],
   [
-   8,
+   9,
    120,
    0,
    1487,
@@ -3303,7 +3372,7 @@
    "VAE"
   ],
   [
-   9,
+   10,
    138,
    0,
    1487,
@@ -3311,7 +3380,7 @@
    "STRING"
   ],
   [
-   10,
+   11,
    2003,
    0,
    1487,
@@ -3319,7 +3388,7 @@
    "INT"
   ],
   [
-   11,
+   12,
    2003,
    1,
    1487,
@@ -3327,7 +3396,7 @@
    "INT"
   ],
   [
-   12,
+   13,
    131,
    1,
    1487,
@@ -3335,7 +3404,7 @@
    "INT"
   ],
   [
-   13,
+   14,
    137,
    0,
    1487,
@@ -3343,7 +3412,7 @@
    "IMAGE"
   ],
   [
-   14,
+   15,
    723,
    0,
    1487,
@@ -3351,7 +3420,7 @@
    "IMAGE"
   ],
   [
-   15,
+   16,
    727,
    0,
    1487,
@@ -3359,7 +3428,7 @@
    "IMAGE"
   ],
   [
-   16,
+   17,
    129,
    0,
    4010,
@@ -3367,7 +3436,7 @@
    "INT"
   ],
   [
-   17,
+   18,
    1775,
    0,
    4011,
@@ -3375,7 +3444,7 @@
    "MODEL"
   ],
   [
-   18,
+   19,
    1487,
    0,
    4011,
@@ -3383,7 +3452,7 @@
    "CONDITIONING"
   ],
   [
-   19,
+   20,
    4001,
    0,
    4002,
@@ -3391,7 +3460,7 @@
    "INT"
   ],
   [
-   20,
+   21,
    981,
    0,
    3029,
@@ -3399,7 +3468,7 @@
    "INT"
   ],
   [
-   21,
+   22,
    3028,
    0,
    3029,
@@ -3407,7 +3476,7 @@
    "INT"
   ],
   [
-   22,
+   23,
    1775,
    0,
    4051,
@@ -3415,7 +3484,7 @@
    "MODEL"
   ],
   [
-   23,
+   24,
    3029,
    1,
    4051,
@@ -3423,7 +3492,7 @@
    "INT"
   ],
   [
-   24,
+   25,
    2003,
    0,
    4053,
@@ -3431,7 +3500,7 @@
    "INT"
   ],
   [
-   25,
+   26,
    3026,
    0,
    4053,
@@ -3439,7 +3508,7 @@
    "FLOAT"
   ],
   [
-   26,
+   27,
    2003,
    1,
    4054,
@@ -3447,7 +3516,7 @@
    "INT"
   ],
   [
-   27,
+   28,
    3026,
    0,
    4054,
@@ -3455,7 +3524,7 @@
    "FLOAT"
   ],
   [
-   28,
+   29,
    4051,
    0,
    4052,
@@ -3463,7 +3532,7 @@
    "SIGMAS"
   ],
   [
-   29,
+   30,
    981,
    0,
    4052,
@@ -3471,7 +3540,7 @@
    "INT"
   ],
   [
-   30,
+   31,
    4053,
    1,
    4055,
@@ -3479,7 +3548,7 @@
    "INT"
   ],
   [
-   31,
+   32,
    4054,
    1,
    4055,
@@ -3487,7 +3556,7 @@
    "INT"
   ],
   [
-   32,
+   33,
    131,
    1,
    4055,
@@ -3495,7 +3564,7 @@
    "INT"
   ],
   [
-   33,
+   34,
    4010,
    0,
    4056,
@@ -3503,7 +3572,7 @@
    "NOISE"
   ],
   [
-   34,
+   35,
    4011,
    0,
    4056,
@@ -3511,7 +3580,7 @@
    "GUIDER"
   ],
   [
-   35,
+   36,
    977,
    0,
    4056,
@@ -3519,7 +3588,7 @@
    "SAMPLER"
   ],
   [
-   36,
+   37,
    4052,
    0,
    4056,
@@ -3527,7 +3596,7 @@
    "SIGMAS"
   ],
   [
-   37,
+   38,
    4055,
    0,
    4056,
@@ -3535,7 +3604,7 @@
    "LATENT"
   ],
   [
-   38,
+   39,
    4050,
    0,
    4057,
@@ -3543,7 +3612,7 @@
    "LATENT_UPSCALE_MODEL"
   ],
   [
-   39,
+   40,
    4056,
    1,
    4057,
@@ -3551,7 +3620,7 @@
    "LATENT"
   ],
   [
-   40,
+   41,
    2003,
    0,
    4057,
@@ -3559,7 +3628,7 @@
    "INT"
   ],
   [
-   41,
+   42,
    2003,
    1,
    4057,
@@ -3567,7 +3636,7 @@
    "INT"
   ],
   [
-   42,
+   43,
    129,
    0,
    4058,
@@ -3575,7 +3644,7 @@
    "INT"
   ],
   [
-   43,
+   44,
    4058,
    1,
    4059,
@@ -3583,7 +3652,7 @@
    "INT"
   ],
   [
-   44,
+   45,
    4059,
    0,
    4060,
@@ -3591,7 +3660,7 @@
    "NOISE"
   ],
   [
-   45,
+   46,
    4011,
    0,
    4060,
@@ -3599,7 +3668,7 @@
    "GUIDER"
   ],
   [
-   46,
+   47,
    977,
    0,
    4060,
@@ -3607,7 +3676,7 @@
    "SAMPLER"
   ],
   [
-   47,
+   48,
    4052,
    1,
    4060,
@@ -3615,7 +3684,7 @@
    "SIGMAS"
   ],
   [
-   48,
+   49,
    4057,
    0,
    4060,
@@ -3623,7 +3692,7 @@
    "LATENT"
   ],
   [
-   49,
+   50,
    4001,
    0,
    4003,
@@ -3631,7 +3700,7 @@
    "INT"
   ],
   [
-   50,
+   51,
    1775,
    0,
    4012,
@@ -3639,7 +3708,7 @@
    "MODEL"
   ],
   [
-   51,
+   52,
    4004,
    0,
    4012,
@@ -3647,7 +3716,7 @@
    "INT"
   ],
   [
-   52,
+   53,
    4010,
    0,
    4013,
@@ -3655,7 +3724,7 @@
    "NOISE"
   ],
   [
-   53,
+   54,
    4011,
    0,
    4013,
@@ -3663,7 +3732,7 @@
    "GUIDER"
   ],
   [
-   54,
+   55,
    977,
    0,
    4013,
@@ -3671,7 +3740,7 @@
    "SAMPLER"
   ],
   [
-   55,
+   56,
    4012,
    0,
    4013,
@@ -3679,7 +3748,7 @@
    "SIGMAS"
   ],
   [
-   56,
+   57,
    1487,
    1,
    4013,
@@ -3687,7 +3756,7 @@
    "LATENT"
   ],
   [
-   57,
+   58,
    1774,
    0,
    4021,
@@ -3695,7 +3764,7 @@
    "MODEL"
   ],
   [
-   58,
+   59,
    1487,
    0,
    4021,
@@ -3703,7 +3772,7 @@
    "CONDITIONING"
   ],
   [
-   59,
+   60,
    1774,
    0,
    4022,
@@ -3711,7 +3780,7 @@
    "MODEL"
   ],
   [
-   60,
+   61,
    4005,
    0,
    4022,
@@ -3719,7 +3788,7 @@
    "INT"
   ],
   [
-   61,
+   62,
    4010,
    0,
    4023,
@@ -3727,7 +3796,7 @@
    "NOISE"
   ],
   [
-   62,
+   63,
    4021,
    0,
    4023,
@@ -3735,7 +3804,7 @@
    "GUIDER"
   ],
   [
-   63,
+   64,
    977,
    0,
    4023,
@@ -3743,7 +3812,7 @@
    "SAMPLER"
   ],
   [
-   64,
+   65,
    4022,
    0,
    4023,
@@ -3751,7 +3820,7 @@
    "SIGMAS"
   ],
   [
-   65,
+   66,
    1487,
    1,
    4023,
@@ -3759,7 +3828,7 @@
    "LATENT"
   ],
   [
-   66,
+   67,
    4003,
    2,
    4030,
@@ -3767,7 +3836,7 @@
    "BOOLEAN"
   ],
   [
-   67,
+   68,
    4023,
    0,
    4030,
@@ -3775,7 +3844,7 @@
    "LATENT"
   ],
   [
-   68,
+   69,
    4013,
    0,
    4030,
@@ -3783,7 +3852,7 @@
    "LATENT"
   ],
   [
-   69,
+   70,
    4002,
    2,
    4031,
@@ -3791,7 +3860,7 @@
    "BOOLEAN"
   ],
   [
-   70,
+   71,
    4030,
    0,
    4031,
@@ -3799,7 +3868,7 @@
    "LATENT"
   ],
   [
-   71,
+   72,
    4060,
    0,
    4031,
@@ -3807,7 +3876,7 @@
    "LATENT"
   ],
   [
-   72,
+   73,
    4031,
    0,
    948,
@@ -3815,7 +3884,7 @@
    "LATENT"
   ],
   [
-   73,
+   74,
    119,
    0,
    948,
@@ -3823,7 +3892,7 @@
    "VAE"
   ],
   [
-   74,
+   75,
    4031,
    0,
    980,
@@ -3831,7 +3900,7 @@
    "LATENT"
   ],
   [
-   75,
+   76,
    120,
    0,
    980,
@@ -3839,7 +3908,7 @@
    "VAE"
   ],
   [
-   76,
+   77,
    948,
    0,
    1332,
@@ -3847,7 +3916,7 @@
    "IMAGE"
   ],
   [
-   77,
+   78,
    980,
    0,
    1332,
@@ -3887,7 +3956,7 @@
     1590,
     40,
     600,
-    1265
+    1395
    ],
    "color": "#9d6bff",
    "flags": {}
@@ -3933,7 +4002,7 @@
    "title": "07 // ВИБІР + ДЕКОД",
    "bounding": [
     1590,
-    1340,
+    1470,
     600,
     290
    ],
