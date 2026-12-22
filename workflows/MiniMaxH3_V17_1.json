@@ -3371,34 +3371,7 @@
     "trim_to_audio": false,
     "pingpong": false,
     "save_output": true,
-    "no_preview": false,
-    "videopreview": {
-     "paused": false,
-     "hidden": false,
-     "params": {
-      "storageProvider": "cos",
-      "metadata": {
-       "duration": 11.541666666666666,
-       "kind": "video",
-       "frame_count": 277,
-       "width": 768,
-       "fps": 24,
-       "height": 1344
-      },
-      "cos_url": "https://rh-hk-images.xiaoyaoyou.com//0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4",
-      "workflow": "H3_PRISM_ABC_00002_p80.png",
-      "format": "video/h264-mp4",
-      "subfolder": "",
-      "label": "Normal",
-      "type": "output",
-      "frame_rate": 24,
-      "bucket": "rh-hk-images-1252422369",
-      "score": 60,
-      "filename": "H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4",
-      "fullpath": "/data/ComfyUI/personal/0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio.mp4",
-      "objectKey": "0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4"
-     }
-    }
+    "no_preview": false
    },
    "widgets_values_named": {
     "frame_rate": 24,
@@ -3411,34 +3384,7 @@
     "trim_to_audio": false,
     "pingpong": false,
     "save_output": true,
-    "no_preview": false,
-    "videopreview": {
-     "paused": false,
-     "hidden": false,
-     "params": {
-      "storageProvider": "cos",
-      "metadata": {
-       "duration": 11.541666666666666,
-       "kind": "video",
-       "frame_count": 277,
-       "width": 768,
-       "fps": 24,
-       "height": 1344
-      },
-      "cos_url": "https://rh-hk-images.xiaoyaoyou.com//0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4",
-      "workflow": "H3_PRISM_ABC_00002_p80.png",
-      "format": "video/h264-mp4",
-      "subfolder": "",
-      "label": "Normal",
-      "type": "output",
-      "frame_rate": 24,
-      "bucket": "rh-hk-images-1252422369",
-      "score": 60,
-      "filename": "H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4",
-      "fullpath": "/data/ComfyUI/personal/0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio.mp4",
-      "objectKey": "0ac0d520a1e69bc774d5cec8c683c85e/output/H3_PRISM_ABC_00002_p80-audio_vnkfy_1797650425.mp4"
-     }
-    }
+    "no_preview": false
    },
    "color": "#ffe03a"
   },
